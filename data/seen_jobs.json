@@ -77,48 +77,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-01"
   },
-  "https://fr.indeed.com/viewjob?jk=5a7f80c200581794": {
-    "title": "Employé polyvalent de rest/Equipier (H/F)",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=7669fdac39fb7309": {
-    "title": "Employé Restauration F/H - CDI - Temps Partiel idéal étudiant",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=13a1909f8e00413f": {
-    "title": "Employé Polyvalent de Restauration (F/H)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=311609f2b4c90dc7": {
-    "title": "Employé(e) de Restauration",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=392c72e4452b325d": {
-    "title": "Employé de Restauration Collective F/H",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=3c2e2c235fec332d": {
-    "title": "Serveur (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=e3e44fc0dc5c422e": {
-    "title": "CDI 24H Serveur - EHPAD COGNACQ JAY RUEIL MALMAISON (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
   "https://fr.indeed.com/viewjob?jk=077ecdefe52d1d51": {
     "title": "Serveur - EHPAD Cognacq-Jay Rueil-Malmaison (92) H/F",
     "category": "Restauration (service)",
@@ -29995,6 +29953,48 @@
   },
   "https://fr.indeed.com/viewjob?jk=6e6e372bb1d50185": {
     "title": "Serveur en restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-11-28"
+  },
+  "https://www.linkedin.com/jobs/view/4495381465": {
+    "title": "Médiateur social - Référent de parcours jeunesse (H/F)",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-11-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=a447468630797152": {
+    "title": "CDI - Social Media Manager (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-11-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=4678795a532a1a4f": {
+    "title": "Conseiller de vente alimentaire F/H",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-28"
+  },
+  "https://www.linkedin.com/jobs/view/4495368985": {
+    "title": "Réceptionniste (F/H)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-11-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=1f7b7e1190cc70a6": {
+    "title": "Équipier polyvalent – Serveur / Barman (H/F)",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-11-28"
+  },
+  "https://www.linkedin.com/jobs/view/4495092259": {
+    "title": "Vendeur polyvalent 35H (F/H) - CDI Temps plein",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
+    "first_seen": "2026-11-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=723d2c198585f24b": {
+    "title": "Serveur H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-11-28"
