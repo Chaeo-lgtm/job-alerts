@@ -77,60 +77,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-01"
   },
-  "https://fr.indeed.com/viewjob?jk=077ecdefe52d1d51": {
-    "title": "Serveur - EHPAD Cognacq-Jay Rueil-Malmaison (92) H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=e1ab4f7f50e4eb95": {
-    "title": "Employé polyvalent de restauration (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84163758.html": {
-    "title": "Employé Polyvalent de Restauration H/FSUPER WILD COFFEE",
-    "category": "Restauration (service)",
-    "source": "HelloWork",
-    "first_seen": "2026-10-07"
-  },
-  "https://www.linkedin.com/jobs/view/4476582515": {
-    "title": "Médiateur, Médiatrice Numérique",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=ca1cc1173e4bea2d": {
-    "title": "Médiateur(trice) en environnement et développement durable (f/h) - EC21235",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84168923.html": {
-    "title": "Chargé de Communication H/FJobmania",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=6cd0c8ac1d4ee73e": {
-    "title": "Chargé(e) de projets Jeunesse et Événementiel",
-    "category": "Événementiel",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=f03cc02b179e7a62": {
-    "title": "CDD 30H - Vendeur (h/f/x) - Petit Bateau Paris Montmartre !",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=4a7a20538c4d7353": {
-    "title": "Vendeur en Boulangerie (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
   "https://fr.indeed.com/viewjob?jk=99ff2bae056d8c26": {
     "title": "Vendeur/Vendeuse CDI H/F",
     "category": "Vente",
@@ -28081,7 +28027,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=71195c5dff8376ba": {
     "title": "Chargé de Communication Événementielle Défense et Sécurité H/F",
-    "category": "Communication / création de contenu",
+    "category": "Événementiel",
     "source": "Indeed",
     "first_seen": "2026-11-25"
   },
@@ -29998,5 +29944,59 @@
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-11-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=5288c63bed4ba23c": {
+    "title": "Hôte / Hôtesse d’accueil VIP – CDG",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=dae2736e75eda430": {
+    "title": "Chargé d'accueil et administratif H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=30fb1162f7044857": {
+    "title": "AGENT D'ACCUEIL H/F ROISSY CDG",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4495372786": {
+    "title": "Hôte d'accueil (H/F)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=8661b1fbb4ef935a": {
+    "title": "Receptionniste H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=79ed4f0e82b8ecdd": {
+    "title": "RECEPTIONNISTE H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4495379481": {
+    "title": "Agent technique polyvalent (h/f) (H/F)",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=0db3a47ddee7cd43": {
+    "title": "SERVEUR/SERVEUSE POLYVALENT(E)",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4496057163": {
+    "title": "Serveur confirmé F/H",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
   }
 }
