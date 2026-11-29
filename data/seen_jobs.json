@@ -77,24 +77,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-01"
   },
-  "https://fr.indeed.com/viewjob?jk=99ff2bae056d8c26": {
-    "title": "Vendeur/Vendeuse CDI H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=4055c5c610d82c99": {
-    "title": "Vendeurs (f/h) - CDI 25h/8h - Parly",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=89d7a359537831f8": {
-    "title": "vendeur/vendeuse en restauration",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
   "https://fr.indeed.com/viewjob?jk=2f83939f6e0899d4": {
     "title": "Conseiller de vente H/F",
     "category": "Vente",
@@ -29996,6 +29978,24 @@
   "https://www.linkedin.com/jobs/view/4496057163": {
     "title": "Serveur confirmé F/H",
     "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=ab1f02b15a630bf5": {
+    "title": "Médiathécaire département jeunesse",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=5329eecef227e1d8": {
+    "title": "Vendeur/Vendeuse boulangerie CDD H/F TEMPS PARTIEL CONTRAT ETUDIANT",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4494177136": {
+    "title": "Vendeur polyvalent en magasin Bio H/F 35h",
+    "category": "Vente",
     "source": "Linkedin",
     "first_seen": "2026-11-29"
   }
