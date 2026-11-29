@@ -77,66 +77,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-01"
   },
-  "https://fr.indeed.com/viewjob?jk=2f83939f6e0899d4": {
-    "title": "Conseiller de vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=76e0c6a880194c0e": {
-    "title": "Vendeur H/F - CDI 35H - Swatch - Puteaux (92)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=005e7f478507e887": {
-    "title": "Vendeur H/F - CDD 35H du 10/11 au 07/12 - SWATCH - Paris (75)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=2221f3bdf24a8d10": {
-    "title": "Hôte(sse) d'accueil standardiste H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=ffe3d93276629574": {
-    "title": "Réceptionniste de Nuit (H/F) WE 2 nuits VEN / SAM",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=8811b55c50123c6b": {
-    "title": "Agent d'accueil H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=628fc491f10d12d9": {
-    "title": "Réceptionniste polyvalent H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=a834a78a9db5e810": {
-    "title": "Agent d'accueil et d'entretien (h/f) - EC22482",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=e82e1dcc89f9acfb": {
-    "title": "Agent d'Accueil Polyvalent H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=ac2741dfd67ec3e8": {
-    "title": "[EDS]RECEPTIONNISTE CHECK UP CENTER H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
   "https://www.linkedin.com/jobs/view/4476579591": {
     "title": "Réceptionniste",
     "category": "Accueil / réception",
@@ -29996,6 +29936,66 @@
   "https://www.linkedin.com/jobs/view/4494177136": {
     "title": "Vendeur polyvalent en magasin Bio H/F 35h",
     "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=aedc35a473ebe797": {
+    "title": "Chargé de Communication H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4496093232": {
+    "title": "CHEF DE PROJET COMMUNICATION CONFIRME - H/F",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4494237498": {
+    "title": "Communications & Creator Strategy Manager (M/F/NB)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4495031450": {
+    "title": "Chargé·e de communication senior - CDI (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4495377558": {
+    "title": "Community Manager (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=8e0cf85e66f4c62b": {
+    "title": "Vendeur en magasin H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=0a26523a2e0d58ea": {
+    "title": "Vendeur/Vendeuse en boulangerie pâtisserie chocolaterie H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/85982754.html": {
+    "title": "Conseiller de Vente H/FGroupe Eram",
+    "category": "Vente",
+    "source": "HelloWork",
+    "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=fd47d03870c87fed": {
+    "title": "Barman/Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-11-29"
+  },
+  "https://www.linkedin.com/jobs/view/4413653585": {
+    "title": "Serveur F/H",
+    "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-11-29"
   }
