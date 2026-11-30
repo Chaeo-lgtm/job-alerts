@@ -77,78 +77,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-01"
   },
-  "https://www.linkedin.com/jobs/view/4476579591": {
-    "title": "Réceptionniste",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=92fc2f5d005077eb": {
-    "title": "Receptioniste de nuit H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://www.linkedin.com/jobs/view/4474360165": {
-    "title": "CDI TEMPS COMPLET - Réceptionniste - Banque Paris 8e",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=2017b9cb0414e993": {
-    "title": "Equipière polyvalente en restauration rapide H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=f4322696e84c3f91": {
-    "title": "Employé polyvalent en restauration collective H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=9ea1d3b2e8d89b22": {
-    "title": "Serveur/Barman H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=1b25824b4a877ff4": {
-    "title": "Employé(e) polyvalent(e) en restauration – Cuisine",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=2bec3f298d95d80e": {
-    "title": "Serveur en salle H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=1279124133fc9ab3": {
-    "title": "Serveur en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=9ab0082493636428": {
-    "title": "EMPLOYE POLYVALENT RESTAURATION",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=32dc0e3c65edf023": {
-    "title": "Employé polyvalent de restauration - EHPAD COGNACQ JAY RUEIL MALMAISON H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
-  "https://fr.indeed.com/viewjob?jk=de9b59659d2c3af0": {
-    "title": "CDI 24H Serveur - EHPAD COGNACQ JAY RUEIL MALMAISON (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-07"
-  },
   "https://www.linkedin.com/jobs/view/4476577413": {
     "title": "Commis de salle",
     "category": "Restauration (service)",
@@ -29998,5 +29926,77 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-11-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=ed475de530b47216": {
+    "title": "CHARGE(E) DE COMMUNICATION H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://www.linkedin.com/jobs/view/4494207448": {
+    "title": "Communications & Creator Strategy Manager (M/F/NB)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-11-30"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/79521298.html": {
+    "title": "Community Manager H/FInstitut F2I",
+    "category": "Communication / création de contenu",
+    "source": "HelloWork",
+    "first_seen": "2026-11-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=69791059f7f90ed9": {
+    "title": "Conseiller.ère de vente - Temps Partiel (CDD)",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=8a1f3372457c85aa": {
+    "title": "Vendeur/Vendeuse",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=45a459d48c703bc7": {
+    "title": "Conseiller de vente H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/75032171.html": {
+    "title": "Conseiller de Vente H/FIntense Marketing",
+    "category": "Vente",
+    "source": "HelloWork",
+    "first_seen": "2026-11-30"
+  },
+  "https://www.linkedin.com/jobs/view/4496099154": {
+    "title": "Réceptionniste accueil",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-11-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=d46020462584cc56": {
+    "title": "Equipier Polyvalent 35H (H/F)",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=8ceacd65756e1572": {
+    "title": "Equipier Polyvalent 35H (H/F)",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=700951fa7e3a9485": {
+    "title": "Employé polyvalent de restauration (H/F)",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-11-30"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/79520396.html": {
+    "title": "Employé Polyvalent de Restauration H/FGaleries Lafayette",
+    "category": "Restauration (service)",
+    "source": "HelloWork",
+    "first_seen": "2026-11-30"
   }
 }
