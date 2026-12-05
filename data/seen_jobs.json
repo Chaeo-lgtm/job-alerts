@@ -65,54 +65,6 @@
     "source": "HelloWork",
     "first_seen": "2026-09-24"
   },
-  "https://fr.indeed.com/viewjob?jk=9133aeb2dbffbe38": {
-    "title": "Conseiller de vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://www.linkedin.com/jobs/view/4478339577": {
-    "title": "Hôte d'accueil polyvalent",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=113c2fd0f8b98ab8": {
-    "title": "Employé polyvalent en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=e80e8188a04b1069": {
-    "title": "Vendeuse/Vendeur - Boulangerie H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=d6c512752b9ca44f": {
-    "title": "Conseiller de vente - Renfort fin d'année F/H",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=35ed06310d67985e": {
-    "title": "Conseiller de Vente H/F – Paris Gare de l'Est | 35h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=5baa7f07422c47df": {
-    "title": "Employé polyvalent/ Livreur en restauration rapide H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4475680713": {
-    "title": "Montage Vidéo - Média Sport & Podcast",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
   "https://www.linkedin.com/jobs/view/4475229314": {
     "title": "Journaliste vidéo Brand Content (CDD/CDI)",
     "category": "Audiovisuel / photo / graphisme",
@@ -29997,6 +29949,54 @@
     "title": "Serveur / Serveuse de restaurant",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=8bfdc06bc12d500a": {
+    "title": "Vendeur boulangerie H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=0c77215b46b171b6": {
+    "title": "Conseiller de vente H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=26f059084236eecb": {
+    "title": "Réceptionniste Hôtel H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=8cf11f63ee2ea7d8": {
+    "title": "Serveur / Serveuse (H/F) – Restaurant Laotien – Paris 9e (35h)",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=866b23c08c9a8c89": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=bd46341695c7473e": {
+    "title": "Employé polyvalent de restauration rapide H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=38456e58e2f9a2d7": {
+    "title": "vendeur préparateur de restauration rapide H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.linkedin.com/jobs/view/4497808630": {
+    "title": "Agent d'accueil entretien et de restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
     "first_seen": "2026-12-05"
   }
 }
