@@ -65,84 +65,6 @@
     "source": "HelloWork",
     "first_seen": "2026-09-24"
   },
-  "https://fr.indeed.com/viewjob?jk=63377d7019a11e4b": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-10"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84321216.html": {
-    "title": "Employé de Restaurant CDD H/FASF RESTAURATION",
-    "category": "Restauration (service)",
-    "source": "HelloWork",
-    "first_seen": "2026-10-10"
-  },
-  "https://fr.indeed.com/viewjob?jk=c321e80d481ce8a1": {
-    "title": "Equipier magasin F/H",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=e7ef00104c20d7d8": {
-    "title": "Chargé de Communication Interne & Externe Hf H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=319ada5668f5d196": {
-    "title": "Vendeur (H/F)-cdi 35h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=4bf5861081445f7f": {
-    "title": "Vendeur - CDD (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=296278d82ce5d900": {
-    "title": "Vendeur(se) 35h CDD Rue de Rivoli",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=15de04491a2ca21c": {
-    "title": "Hôte / Hôtesse d’accueil VIP – CDG",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=c90dbcd991aac558": {
-    "title": "Serveur H/F CDI",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=420b0b426664912e": {
-    "title": "Employé polyvalent de restauration (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=1c5b9a3a07683f15": {
-    "title": "Barista / Employé Polyvalent de Restauration H/F - Starbucks",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=89a77313894bf347": {
-    "title": "Employé polyvalent en restauration H/F - POEI",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
-  "https://fr.indeed.com/viewjob?jk=b0e9fd58d7454525": {
-    "title": "Conseiller de ventes H/F Equipe du matin",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-11"
-  },
   "https://fr.indeed.com/viewjob?jk=9133aeb2dbffbe38": {
     "title": "Conseiller de vente H/F",
     "category": "Vente",
@@ -29997,6 +29919,84 @@
     "title": "Agent Polyvalent Restauration H/FARMEE DE L'AIR ET DE L'ESPACE",
     "category": "Restauration (service)",
     "source": "HelloWork",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/86212272.html": {
+    "title": "Agent de Poste de Contrôle et d'Intervention de Nuit - Musée du Louvre H/FEtablissements publics locaux",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "HelloWork",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.linkedin.com/jobs/view/4498547787": {
+    "title": "Chargé de marketing Arte Médiathèque F/H",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.linkedin.com/jobs/view/4496167010": {
+    "title": "Manager de projet communication interne - (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.linkedin.com/jobs/view/4497591693": {
+    "title": "Chargé(e) de mission - événements, communication et formation (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.linkedin.com/jobs/view/4498891009": {
+    "title": "Journaliste vidéo Brand Content (CDD/CDI)",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=343e4691cb59fdca": {
+    "title": "Vendeur.ses temps partiel 15h/sem- LE PETIT SOUK PASSY",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=022582610c008d11": {
+    "title": "Conseiller de vente prêt à porter H/F 35H CDI CC CRETEIL SOLEIL",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=48b169b8bba88db3": {
+    "title": "JOB ETUDIANT - Agent d'accueil aéroportuaire (vacances scolaires, weekends)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://www.linkedin.com/jobs/view/4497126841": {
+    "title": "Réceptionniste de Nuit (F/H)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=0b9044af509daa0c": {
+    "title": "Réceptionniste (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=c650dd1151d227da": {
+    "title": "Employé polyvalent en restauration H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=ce3061ab0defa1af": {
+    "title": "Serveur en restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-05"
+  },
+  "https://fr.indeed.com/viewjob?jk=34f1c1ce53b2855a": {
+    "title": "Serveur / Serveuse de restaurant",
+    "category": "Restauration (service)",
+    "source": "Indeed",
     "first_seen": "2026-12-05"
   }
 }
