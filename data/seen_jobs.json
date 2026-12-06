@@ -71,24 +71,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-12"
   },
-  "https://fr.indeed.com/viewjob?jk=b4f0048fa0d6281d": {
-    "title": "Vendeur F/H - CDD 1 mois - Temps Partiel",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=3560b65a35783d45": {
-    "title": "Vendeur.se",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=d77a60563d9b577f": {
-    "title": "Vendeur en boulangerie-pâtisserie Matin H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
   "https://fr.indeed.com/viewjob?jk=82a96ddff0244db2": {
     "title": "Vendeur F/H - CDD 1 mois - Temps Plein",
     "category": "Vente",
@@ -28885,7 +28867,7 @@
   },
   "https://www.linkedin.com/jobs/view/4495710608": {
     "title": "Chargé(e) de mission - événements, communication et formation",
-    "category": "Communication / création de contenu",
+    "category": "Événementiel",
     "source": "Linkedin",
     "first_seen": "2026-12-04"
   },
@@ -29569,7 +29551,7 @@
   },
   "https://www.linkedin.com/jobs/view/4498827422": {
     "title": "Chargé.e de communication événementielle (CDI) H/F",
-    "category": "Communication / création de contenu",
+    "category": "Événementiel",
     "source": "Linkedin",
     "first_seen": "2026-12-05"
   },
@@ -29997,6 +29979,24 @@
     "title": "Equipiers Salle - Nouveau Concept K-Food H/FMaison de Corée",
     "category": "Restauration (service)",
     "source": "HelloWork",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=87ae6adac5720de3": {
+    "title": "Employé(e) polyvalent(e) salle & cuisine – Smash Theory",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=7503c968ac49875b": {
+    "title": "Serveur/Barman H/F Temps partiel",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=3c10d1fae7d62700": {
+    "title": "Équipier polyvalent en restauration ( permis B ou AM) H/F - CDD",
+    "category": "Restauration (service)",
+    "source": "Indeed",
     "first_seen": "2026-12-06"
   }
 }
