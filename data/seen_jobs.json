@@ -65,78 +65,6 @@
     "source": "HelloWork",
     "first_seen": "2026-09-24"
   },
-  "https://fr.indeed.com/viewjob?jk=737bf77e0e5de288": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=84258e7bc1cda731": {
-    "title": "Employé polyvalent en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=5e5db3365847a4ba": {
-    "title": "Assistant médiathécaire jeunesse",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=4d98cd7c187c9907": {
-    "title": "STAGE Gestion des maisons de site et musées thématiques",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4475135756": {
-    "title": "Stage - Culture & Exposition - Janvier 2027",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84338967.html": {
-    "title": "Office Manager - Chargé de Communication H/FRATP Cap Île-de-France",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=6f60823771deafa9": {
-    "title": "CRÉATEUR·RICE DE CONTENU",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=6b64e6f74074a949": {
-    "title": "Créateur(trice) de contenu",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4477591483": {
-    "title": "Social Media Manager & Créateur Vidéo H/F",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4477587628": {
-    "title": "Assistant communication (H/F)",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=1a239b59a005e8b7": {
-    "title": "Chargé.e de projet « Valorisation de la randonnée et événementiel » (CDD)",
-    "category": "Événementiel",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4476002200": {
-    "title": "AV Technical Specialist - Video - Paris",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84350309.html": {
     "title": "Monteur·se Vidéo - Community Manager H/FYnov Paris Ouest - Nanterre",
     "category": "Audiovisuel / photo / graphisme",
@@ -15210,7 +15138,7 @@
     "first_seen": "2026-11-05"
   },
   "https://www.hellowork.com/fr-fr/emplois/85182964.html": {
-    "title": "Hôtesse d'Accueil - CDI - 35H + Heure Supp - Bilingue Anglais H/FDSD OrganisationSuper recruteur",
+    "title": "Hôtesse d'Accueil - CDI - 35H + Heure Supp - Bilingue Anglais H/FDSD Organisation",
     "category": "Accueil / réception",
     "source": "HelloWork",
     "first_seen": "2026-11-05"
@@ -29317,7 +29245,7 @@
   },
   "https://www.linkedin.com/jobs/view/4498510595": {
     "title": "Graphiste/Motion Designer Vidéaste Social Media pour un média",
-    "category": "Audiovisuel / photo / graphisme",
+    "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-04"
   },
@@ -29641,7 +29569,7 @@
   },
   "https://www.linkedin.com/jobs/view/4498827422": {
     "title": "Chargé.e de communication événementielle (CDI) H/F",
-    "category": "Événementiel",
+    "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-05"
   },
@@ -29998,5 +29926,77 @@
     "category": "Équipier polyvalent",
     "source": "Indeed",
     "first_seen": "2026-12-05"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/78670966.html": {
+    "title": "Community Manager H/FInstitut F2I",
+    "category": "Communication / création de contenu",
+    "source": "HelloWork",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4495497400": {
+    "title": "Social media manager & graphic designer",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4497147028": {
+    "title": "Assistant(e) marketing et communication (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=8a702bfbd585e7b4": {
+    "title": "Commercial chargé d'accueil",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=5c4fbbfa8594ddcd": {
+    "title": "Contrat de professionnalisation – Hôtes et Hôtesses d’accueil Aéroportuaire (H/F) (28 h/semaine)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=392c516aaba98b55": {
+    "title": "Chargé d'Accueil et Assistant Administratif (temps partiel 50%-60%) F/H",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4497705150": {
+    "title": "Serveur / Serveuse de brasserie (H/F)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4497141259": {
+    "title": "Serveur / Serveuse (H/F)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4495137797": {
+    "title": "Serveur(se) / barman polyvalent(e) (H/F)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4497768393": {
+    "title": "Commis de Restauration / Salle - Petit Déjeuner H/F",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/84081975.html": {
+    "title": "Employé de Restauration Collective H/FNewrest Services & Supports",
+    "category": "Restauration (service)",
+    "source": "HelloWork",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/83050626.html": {
+    "title": "Equipiers Salle - Nouveau Concept K-Food H/FMaison de Corée",
+    "category": "Restauration (service)",
+    "source": "HelloWork",
+    "first_seen": "2026-12-06"
   }
 }
