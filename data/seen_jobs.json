@@ -71,54 +71,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-12"
   },
-  "https://fr.indeed.com/viewjob?jk=82a96ddff0244db2": {
-    "title": "Vendeur F/H - CDD 1 mois - Temps Plein",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=b48159ef6712843f": {
-    "title": "CDD hiver Vendeur-se Temps Plein Novembre/ Décembre",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=bd01ffeae011962c": {
-    "title": "Conseiller-ère Vente Omnicanal (H/F) - Temps partiel - Sports Collectifs",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=ade403e217c2c6a9": {
-    "title": "CDI TEMPS PLEIN - Profil évolutif / Vendeur-se",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=c08e273c2d5afa4d": {
-    "title": "Conseiller de Vente CDD H/F – Paris Forum des Halles | 25-34h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://fr.indeed.com/viewjob?jk=1eb5d29d84781750": {
-    "title": "Vendeur / Vendeuse en boulangerie-pâtisserie Salon de Thé (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4478503085": {
-    "title": "Conseiller(e) de vente (F/H) - Paris La Canopée- CDI 35H",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.linkedin.com/jobs/view/4477533005": {
-    "title": "Conseiller de Vente - Joaillerie H/F",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-12"
-  },
   "https://www.linkedin.com/jobs/view/4475697628": {
     "title": "Conseiller de Vente (H/F) -Joaillerie Multimarque - CDI - Paris",
     "category": "Vente",
@@ -29551,7 +29503,7 @@
   },
   "https://www.linkedin.com/jobs/view/4498827422": {
     "title": "Chargé.e de communication événementielle (CDI) H/F",
-    "category": "Événementiel",
+    "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-05"
   },
@@ -29995,6 +29947,54 @@
   },
   "https://fr.indeed.com/viewjob?jk=3c10d1fae7d62700": {
     "title": "Équipier polyvalent en restauration ( permis B ou AM) H/F - CDD",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=cd0d6f4e95c8205a": {
+    "title": "Vendeur / Vendeuse confirmé(e) H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=34278321ed406198": {
+    "title": "Vendeur polyvalent H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/86230212.html": {
+    "title": "Vendeur - Vendeuse en Magasin de Luxe - Paris 75 H/FChronos Intérim",
+    "category": "Vente",
+    "source": "HelloWork",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=dc2f3484118e2fab": {
+    "title": "Agent d'accueil H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=f5a5fa5e7a1054da": {
+    "title": "Agent d'accueil, de caisse et d'entretien H/F - CDD 6 mois",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://www.linkedin.com/jobs/view/4446812522": {
+    "title": "Réceptionniste H/F",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=7535bd55142d9e7c": {
+    "title": "Employé polyvalent de restauration rapide H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-06"
+  },
+  "https://fr.indeed.com/viewjob?jk=41881603930b182f": {
+    "title": "Serveur en restauration H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-06"
