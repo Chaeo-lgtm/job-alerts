@@ -59,60 +59,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-15"
   },
-  "https://fr.indeed.com/viewjob?jk=9eb6fc990ca90b7b": {
-    "title": "Conseiller(ère) de vente CDD 35h H/F - Magasin Moida",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
-  "https://fr.indeed.com/viewjob?jk=1b5cb452be6d2396": {
-    "title": "Conseiller.e de Vente CDD Noël",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
-  "https://fr.indeed.com/viewjob?jk=01328e913fb59598": {
-    "title": "Conseiller/e de vente H/F vrai/e passionné/e de la déco",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
-  "https://www.linkedin.com/jobs/view/4477345141": {
-    "title": "Hôte d’accueil polyvalent (H/F/NB)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-16"
-  },
-  "https://fr.indeed.com/viewjob?jk=68c98b624c4c3209": {
-    "title": "Réceptionniste polyvalent (H/F/X)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
-  "https://fr.indeed.com/viewjob?jk=99b89ce3743ef0f6": {
-    "title": "FR - Réceptionniste - Mission Extra (H/F/X)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
-  "https://fr.indeed.com/viewjob?jk=9abedb1ff6b6e790": {
-    "title": "Réceptionniste / Night Auditor H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/80197265.html": {
-    "title": "Employé de Restauration Collective H/FRéseau alliance",
-    "category": "Restauration (service)",
-    "source": "HelloWork",
-    "first_seen": "2026-10-16"
-  },
-  "https://fr.indeed.com/viewjob?jk=2005374aca9d9319": {
-    "title": "Charge·e Communication H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-16"
-  },
   "https://www.linkedin.com/jobs/view/4462457409": {
     "title": "E-reputation & Social Media Associate H/F",
     "category": "Communication / création de contenu",
@@ -29998,5 +29944,59 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-12"
+  },
+  "https://www.linkedin.com/jobs/view/4501752001": {
+    "title": "COMMUNICATION OFFICER - TOTALENERGIES DIGITAL FACTORY",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-13"
+  },
+  "https://fr.indeed.com/viewjob?jk=1259df093bacb836": {
+    "title": "COMMUNICATION OFFICER - TOTALENERGIES DIGITAL FACTORY",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-13"
+  },
+  "https://fr.indeed.com/viewjob?jk=f3a08fbb1d225ef8": {
+    "title": "Conseiller(ère) de vente en parfumerie H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-13"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/86380528.html": {
+    "title": "TP Conseiller de Vente H/FInstitut F2I",
+    "category": "Vente",
+    "source": "HelloWork",
+    "first_seen": "2026-12-13"
+  },
+  "https://fr.indeed.com/viewjob?jk=83d0388df809a9eb": {
+    "title": "Agent d'accueil aéroportuaire H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-13"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/84340744.html": {
+    "title": "Hôte d'Accueil en Entreprise H/FGroupe ONET",
+    "category": "Accueil / réception",
+    "source": "HelloWork",
+    "first_seen": "2026-12-13"
+  },
+  "https://fr.indeed.com/viewjob?jk=ec05fb72855012db": {
+    "title": "Équipier polyvalent salle & cuisine ouverte – petit-déjeuner, brunch & déjeuner, sans coupure (H/F)",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-13"
+  },
+  "https://fr.indeed.com/viewjob?jk=6f65ec70dc58c5e1": {
+    "title": "Serveur en restauration H/F - 11h-16h - pas le week-en",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-13"
+  },
+  "https://fr.indeed.com/viewjob?jk=3530c543a1827366": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-13"
   }
 }
