@@ -59,216 +59,6 @@
     "source": "HelloWork",
     "first_seen": "2026-10-15"
   },
-  "https://www.hellowork.com/fr-fr/emplois/84588877.html": {
-    "title": "Chef de Projet Événementiel - Paris H/FJobmania",
-    "category": "Événementiel",
-    "source": "HelloWork",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.linkedin.com/jobs/view/4478623045": {
-    "title": "Office Manager - Événementiel & Communication",
-    "category": "Événementiel",
-    "source": "Linkedin",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=044f954a6a15ed06": {
-    "title": "Infographiste H/F",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84579737.html": {
-    "title": "Illustrateur·rice - Designer Graphique H/FVIV",
-    "category": "Illustration / arts visuels",
-    "source": "HelloWork",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=9eab59b288ef4968": {
-    "title": "Vendeur/Vendeuse en boulangerie H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=f45858e42b78a9e9": {
-    "title": "Conseiller de vente H/F - CDI 35H - CARROUSEL DU LOUVRE",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=5c93fc6b583e8db2": {
-    "title": "CDD - Conseiller de Vente - Samedi et/ou Dimanche (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=8f7a890f4abb29df": {
-    "title": "CDI - Vendeur.euse 30h (Paris)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=4def83dabca9e5a8": {
-    "title": "Vendeur chaussures H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=7a43bef9b2c1d416": {
-    "title": "Conseiller de vente/ stockiste (H/F) CDI 20h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=269f59c21e4d6d5e": {
-    "title": "Conseiller de vente H/F - CDI TEMPS PARTIEL - CARROUSEL DU LOUVRE",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=47a21408db0c590a": {
-    "title": "Vendeur(euse) en CDD 20H",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=930f1922176ad26c": {
-    "title": "Conseiller de vente Paris - CDD (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.linkedin.com/jobs/view/4478126885": {
-    "title": "Conseiller de vente (H/F) CDI 35h - Francs Bourgeois",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.linkedin.com/jobs/view/4481243504": {
-    "title": "Conseiller de vente (H/F) CDI 35h",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/80304482.html": {
-    "title": "Conseiller de Vente Technique H/FCastorama",
-    "category": "Vente",
-    "source": "HelloWork",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=a36b982e9672ff75": {
-    "title": "Hôte d'accueil (H/F) cdi temps partiel",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=a8a36ea9e0d8bfda": {
-    "title": "HOTE / HOTESSE D'ACCUEIL AEROPORTUAIRE H/F (Roissy) H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=ff80a7a3df64f973": {
-    "title": "Agent d'Accueil (H/F/N)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=186d82bf000fc708": {
-    "title": "Hôte(sse) d’accueil pour un éditeur de logiciels",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=02566fb1d3dac31d": {
-    "title": "Hôte(sse) d'accueil () H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=9772b7eaa7d1abc2": {
-    "title": "Agent d accueil au CCAS H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=10359636b9ff78a4": {
-    "title": "Hôte(sse) d’accueil / Standardiste - Secteur du transport et de la logistique",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.linkedin.com/jobs/view/4480260853": {
-    "title": "Hôte(sse) d’accueil - Secteur de la formation professionnelle",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=430614b02c54f0c0": {
-    "title": "Hôte / Hôtesse d'accueil (H/F)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=f4570ccd1eee3ae3": {
-    "title": "Hôte(sse) d’accueil - Secteur de la formation professionnelle",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=0a8283fa989434b2": {
-    "title": "Hôte d'accueil (H/F) - cdi-",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=0a156e34bc4863dc": {
-    "title": "Hôte(sse) d’accueil pour une école de management",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.linkedin.com/jobs/view/4480506782": {
-    "title": "Hôte(sse) d'accueil - CDI temps complet - Paris 5",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84576281.html": {
-    "title": "Hotesse d'Accueil 35H H/FLa Closerie des Lilas",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=ff86c91220cae463": {
-    "title": "Équipier polyvalent en restauration Poke H/F – CDI 35h – Sans coupure",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84503010.html": {
-    "title": "Equipier de Vente Polyvalent - Quartier Rochechouart 9Em H/FManpower France",
-    "category": "Équipier polyvalent",
-    "source": "HelloWork",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=24ebb5ab041a6a10": {
-    "title": "Serveur / Serveuse Petit-Déjeuner (H/F) – 35h",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=3a59fdf026b41eb4": {
-    "title": "Serveur(se) - Brunch & Coffee - Paris 7°",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
-  "https://fr.indeed.com/viewjob?jk=730d7324b0b04bb2": {
-    "title": "Serveur / Serveuse (H/F) – 2 postes à pourvoir",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-19"
-  },
   "https://fr.indeed.com/viewjob?jk=7a868107ec722c76": {
     "title": "Serveur.se temps plein partiel Dimanche au Vendredi midi CDD",
     "category": "Restauration (service)",
@@ -29995,6 +29785,216 @@
   },
   "https://www.linkedin.com/jobs/view/4501242333": {
     "title": "Employé Polyvalent de Restauration (F/H) - Châtenay-Malabry (92)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=8f4e11c4585e3daa": {
+    "title": "Chargé(e) de Communication F/H",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=8bb8bd2d09d658d6": {
+    "title": "Chef de projet communication H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=fabc8321be4af2a2": {
+    "title": "Chargé(e) de relations presse et communication éditoriale 26-27 (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=c3356dd72cf4af2f": {
+    "title": "Créateur·trice de Contenu Content Manager - Community Manager H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=89fd7f5cf4e00152": {
+    "title": "Chargé de Communication Digitale H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=c8ad7b75d8e48dac": {
+    "title": "Chargé de Communication Presse et Influence H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=060824fa747deb06": {
+    "title": "Assistant Communication H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4501193531": {
+    "title": "Junior Communications & Creator Strategy Coordinator (M/W/NB)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4502191780": {
+    "title": "Chargé(e) de relations presse et communication éditoriale 26-27 (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4501491125": {
+    "title": "Graphiste Multimédia & IA Junior (H/F)",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/86564677.html": {
+    "title": "Architecte d'Intérieur Dessinateur - Paris H/FVene Recrutement et Intérim",
+    "category": "Illustration / arts visuels",
+    "source": "HelloWork",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=96210b33ddf1a7e9": {
+    "title": "Vendeur polyvalent 35H (F/H) - CDI Temps plein",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=4d5e467de08af52f": {
+    "title": "Vendeur / Vendeuse à Paris Les Halles, CDI (35h)",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=434b9c7296ad2e71": {
+    "title": "Conseiller/ère de vente",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=e544b06dedb3f4f9": {
+    "title": "Conseiller(ère) de vente CDD 35h H/F - Magasin Moida K-beauty",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=dfb8f9f8c5af9913": {
+    "title": "Vendeur H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4501481652": {
+    "title": "Conseiller(ère) de vente comptoir",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=dfc538badf6c800d": {
+    "title": "Conseiller de vente F/H - CDD 20h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=9a125b5ac6ef5aea": {
+    "title": "Agent d’accueil et d’intervention (Metro) F/H (ORA/ RATP DEV)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=251413b6fa38c792": {
+    "title": "EXTRA Réceptionniste H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=a658cbe57de9ae8a": {
+    "title": "RECEPTIONNISTE H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.hellowork.com/fr-fr/emplois/75784729.html": {
+    "title": "Chargé d'Accueil H/FMcDonald's France",
+    "category": "Accueil / réception",
+    "source": "HelloWork",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=67406afb6e08541d": {
+    "title": "Hôte(sse) d'accueil vestiaire H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=497377e41fad6153": {
+    "title": "Hôte d'accueil - CDI 21H/semaine - H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=a5d5546cf7ae01b7": {
+    "title": "Hôte(sse) d’accueil (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=b3d96495800c261a": {
+    "title": "Hôte d'accueil caisse polyvalent h/f",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4502162010": {
+    "title": "Réceptionniste Polyvalent(e) Junior (H/F), CDI, Temps plein, Paris 4ème",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4502184832": {
+    "title": "Réceptionniste Polyvalent(e) de nuit en CDI, Temps Plein, Paris 4ème",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=a6d73c0a94e9a5c1": {
+    "title": "Equipier Polyvalent (F/H) - Hôtel Plaza Tour Eiffel",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=0b09c2b46eba25c9": {
+    "title": "Serveur en salle H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=03d89cfed2071530": {
+    "title": "Serveur Polyvalent Petit-Déjeuner (F/H)-Kopster Hotel Paris Porte de Versailles",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://fr.indeed.com/viewjob?jk=6c941c51132c7e30": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4502120261": {
+    "title": "Serveur (F/H)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4501876738": {
+    "title": "Serveur(se) (H/F)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-16"
+  },
+  "https://www.linkedin.com/jobs/view/4501864233": {
+    "title": "Serveur(se) confirmé(e) (H/F)",
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-16"
