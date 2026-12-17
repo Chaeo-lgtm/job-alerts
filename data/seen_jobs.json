@@ -1,172 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/77447114.html": {
-    "title": "Médiateur H/FMusea",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "HelloWork",
-    "first_seen": "2026-09-22"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/67219006.html": {
-    "title": "Hôte & Hôtesse d'Accueil en Entreprise H/FCharlestown",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-09-22"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/82245237.html": {
-    "title": "Hôte - Hôtesse d'Accueil - CDI - 25H00 - Semaine - Après-Midi H/FDSD Organisation",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-09-22"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/83289100.html": {
-    "title": "Hôte - Hôtesse d'Accueil - Luxe - Haute Couture - CDI - 30H à 40H - Semaine H/FDSD Organisation",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-09-22"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/83289053.html": {
-    "title": "Agent d'Accueil H/FFitness ParkSuper recruteur",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-09-22"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/80422648.html": {
-    "title": "Gestionnaire Accueil Bibliothèque des Grands-Moulins H/FUniversité Paris Cité",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "HelloWork",
-    "first_seen": "2026-09-22"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/83631756.html": {
-    "title": "Hôte - Hôtesse d'Accueil Multisites H/FGroupe TDSSuper recruteur",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-09-24"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84350309.html": {
-    "title": "Monteur·se Vidéo - Community Manager H/FYnov Paris Ouest - Nanterre",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "HelloWork",
-    "first_seen": "2026-10-12"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84433086.html": {
-    "title": "Recrutement - Hôtes & Hôtesses d'Accueil Événementiel Trilingues H/FMahola",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-14"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84472862.html": {
-    "title": "Serveur Restauration Serveur H/FCHANG SHENGSuper recruteur",
-    "category": "Restauration (service)",
-    "source": "HelloWork",
-    "first_seen": "2026-10-15"
-  },
-  "https://fr.indeed.com/viewjob?jk=162fb55cd71f1617": {
-    "title": "Équipier polyvalent - H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=38304cfb313f3247": {
-    "title": "Serveur (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=434fe47d10897359": {
-    "title": "serveur(euse) polyvalent(te)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481221166": {
-    "title": "Serveur / Serveuse Petit-Déjeuner (H/F) – 35h",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=02ea32406603a1f5": {
-    "title": "Équipier polyvalent de restauration rapide H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=3da38b97c0a834e6": {
-    "title": "CHEF DE PROGRAMME ANIMAL MEDIATEUR (H/F)",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=ee6594f675957090": {
-    "title": "Chargé(e) de Communication Corporate, Interne & Marque Employeur (CDD) - H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=5d0f26251d796934": {
-    "title": "Internship : Gin & Apéritif Communication & Content Intern (H/F)",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=cdd1e1615ecf3dd9": {
-    "title": "Chargé de la billetterie et d'accueil (H/F) - CDD de remplacement - EC20724",
-    "category": "Événementiel",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/78055853.html": {
-    "title": "Conseiller de Vente - Esthéticien H/FBenefit Cosmetics SAS",
-    "category": "Vente",
-    "source": "HelloWork",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4476443873": {
-    "title": "Agent d'accueil F/H",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=b73af63c64b4b2cf": {
-    "title": "Réceptionniste en hôtellerie",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=761203dcfee21bb8": {
-    "title": "Équipier polyvalent / Équipière polyvalente de restauration rapide",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=c9ebfbe818d2f15a": {
-    "title": "Equipier Polyvalent 35H (H/F)",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481575260": {
-    "title": "Médiateur.trice culturel.le",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84610255.html": {
-    "title": "Chargé Communication Interne H/FTEAM INSIDE",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=a414d562a431ae50": {
-    "title": "Community Manager H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=1f3b25465968732f": {
-    "title": "Assistante des Ressources Humaines – Événementiel / Pop culture (H/F)",
-    "category": "Événementiel",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
   "https://fr.indeed.com/viewjob?jk=141d94d9628877c6": {
     "title": "Graphiste social media (CDD / CDI)",
     "category": "Audiovisuel / photo / graphisme",
@@ -29997,6 +29829,174 @@
     "title": "Barman/Serveur H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=f5594249a70f22b5": {
+    "title": "Chef de projet Senior Communication Interne H/F/X",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=f3b2a20b4477b69b": {
+    "title": "COMMUNITY MANAGER BtoB F/H",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4503247244": {
+    "title": "CHEF DE PROJET INFLUENCE & CONTENUS L’ORÉALISTAR (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=32cb64d41f7b9a69": {
+    "title": "Assistant(e) d'administration commerciale et de communication",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502424874": {
+    "title": "Assistant(e) d'administration commerciale et de communication",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4503490805": {
+    "title": "Officier Sous-Contrat [TER] - Chargé de communication - COMNUMIA/DANZ-IDF - SURESNES",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4503046910": {
+    "title": "Technico-Commercial Audiovisuel- Porte de Versailles H/F",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4503055426": {
+    "title": "Technico-Commercial Audiovisuel H/F",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502360638": {
+    "title": "Graphiste Maquettiste F/H MAGNIFICAT",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=755eb7dae9220e08": {
+    "title": "DESSINATEUR.TRICE TECHNIQUE DAO/CAO H/F 100% [112384]",
+    "category": "Illustration / arts visuels",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4479555340": {
+    "title": "Dessinateur Bureau d'Etudes H/F",
+    "category": "Illustration / arts visuels",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=a3a31ebded1d2a04": {
+    "title": "Vendeurs (f/h) - CDI 16h - Forum des Halles",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=e25a703b079e7007": {
+    "title": "Vendeur - CDD (H/F)",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502412615": {
+    "title": "Conseiller de Vente - Joaillerie H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502418304": {
+    "title": "Conseiller de Vente H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=367b74c628faed42": {
+    "title": "Hôte d'accueil (H/F)13h-18h30",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=74c17c372e7645a5": {
+    "title": "Hôtes et hôtesses d'accueil - Secteur Luxe (H/F) - 30h00",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=ff8bb9f3df7168a5": {
+    "title": "Réceptionniste (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=e0d1ac591cbe56bd": {
+    "title": "Hôte d'accueil - Restaurant (F/H) - Hôtel du Collectionneur Paris",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502325505": {
+    "title": "Premier Hôte / Première Hôtesse d’accueil (H/F)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502442211": {
+    "title": "Hôte(sse) d'accueil 2500€ - 2700€ Net avec pourboires F/H - Scandito",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=3a1dbf5818d5fbb8": {
+    "title": "Chargé(e) d'accueil bilingue anglais (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=bf11416478fce502": {
+    "title": "Equipier polyvalent H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=d4913ef90c1c679c": {
+    "title": "Équipier polyvalent de restauration rapide H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=9de29fba1851f8cd": {
+    "title": "Équipier Polyvalent H/F - Temps partiel en CDI",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=93b741fb42a5269e": {
+    "title": "COMMIS DE SALLE H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=a63244e91355c09e": {
+    "title": "Serveur/Barman H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502117914": {
+    "title": "AGENT DE RESTAURATION (F/H) - COLLÈGE PAUL BERT (SAVIGNY SUR ORGE)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
     "first_seen": "2026-12-17"
   }
 }
