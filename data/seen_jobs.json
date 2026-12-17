@@ -1,52 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4480491840": {
-    "title": "Chargé de communication collaborateur - Multimédia F/H",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84622071.html": {
-    "title": "Chargé de Communication H/FJobmania",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=d7f2a1c9086eb855": {
-    "title": "Social Media Community Manager (m/f/d)",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84620659.html": {
-    "title": "Chef de Projet Évènementiel H/FLa Fabrique Événementielle",
-    "category": "Événementiel",
-    "source": "HelloWork",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84629698.html": {
-    "title": "Chargé d'Affaires Agencement - Événementiel H/FDe Graët Consulting",
-    "category": "Événementiel",
-    "source": "HelloWork",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4480704065": {
-    "title": "Technicien Contrôle d'accès, Vidéo Surveillance & Intrusion H/F",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481737141": {
-    "title": "Graphiste/Maquettiste H/F",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=e7849034597b40ee": {
-    "title": "Vendeur(euse) en CDI 35H",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
   "https://fr.indeed.com/viewjob?jk=665a598a8cb48f45": {
     "title": "Conseiller de vente F/H/N - CDD Temps partiel",
     "category": "Vente",
@@ -29996,6 +29948,54 @@
   "https://www.linkedin.com/jobs/view/4502437389": {
     "title": "EMPLOYEE POLYVALENTE DE RESTAURATION-CDI (H/F)",
     "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4501603316": {
+    "title": "Community Lead - Technologies, Télécommunications et Médias",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4501186988": {
+    "title": "Community Lead - Technologies, Télécommunications et Médias",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4503730533": {
+    "title": "Vendeur.se PAP Femme premium 35h/sem",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=be770c2524e02055": {
+    "title": "Conseiller de Vente H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502484304": {
+    "title": "Réception - Réceptionniste / Guest Relation (H/F)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4502434536": {
+    "title": "Réceptionniste de Nuit (H/F)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=2561b3c428f7b825": {
+    "title": "Hôte(sse) d’accueil pour un cabinet d'avocats international",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-17"
+  },
+  "https://www.linkedin.com/jobs/view/4493007492": {
+    "title": "Chargée d'accueil/ assistante administrative (H/F)",
+    "category": "Accueil / réception",
     "source": "Linkedin",
     "first_seen": "2026-12-17"
   }
