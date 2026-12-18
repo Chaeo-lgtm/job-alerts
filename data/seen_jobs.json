@@ -1,112 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4481563560": {
-    "title": "Vendeur(euse) en CDI 35H",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=4274ca8158933859": {
-    "title": "Conseiller de vente beauté - CDD/CDI",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4479508275": {
-    "title": "Conseiller de vente confirmé Paris H.F - Scribe",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84632012.html": {
-    "title": "Conseiller de Vente H/FBouygues Telecom",
-    "category": "Vente",
-    "source": "HelloWork",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4480465710": {
-    "title": "RECEPTIONNISTE DE NUIT H/F/X",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481591707": {
-    "title": "Lead Receptionist",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4478691990": {
-    "title": "Réceptionniste de Nuit (F/H)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481744169": {
-    "title": "CDI - Accueil en Entreprise - 40h/semaine - Showroom automobile de luxe",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=0be0d41bcb75d0a3": {
-    "title": "Hôte d'Accueil / Standardiste H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481748148": {
-    "title": "CDI - HÔTE(SSE) D'ACCUEIL - 35H/SEMAINE - CLICHY",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4481567530": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4480470522": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=57af66cfd5bc9cc2": {
-    "title": "Equipier Polyvalent F/H",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=06dab8ddfcff2f79": {
-    "title": "Equipier Polyvalent H/F CDI 15h",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4478697576": {
-    "title": "Equipier Polyvalent F/H",
-    "category": "Équipier polyvalent",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=f762d3d9f787568b": {
-    "title": "Employé polyvalent en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=16d7a1075b4a0662": {
-    "title": "Employé Polyvalent de Restauration (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=7d5d7a33d5924abc": {
-    "title": "Employé polyvalent en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
   "https://fr.indeed.com/viewjob?jk=f9f4ff45913ed174": {
     "title": "Employé polyvalent en restauration H/F",
     "category": "Restauration (service)",
@@ -29088,7 +28980,7 @@
     "first_seen": "2026-12-16"
   },
   "https://fr.indeed.com/viewjob?jk=8a050d6e9d11e754": {
-    "title": "Réceptionniste - Week end",
+    "title": "Réceptionniste - Week end (H/F)",
     "category": "Accueil / réception",
     "source": "Indeed",
     "first_seen": "2026-12-16"
@@ -29995,6 +29887,114 @@
   },
   "https://fr.indeed.com/viewjob?jk=f15926e0fa0804a9": {
     "title": "EMPLOYE POLYVALENT RESTAURATION",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=b9b7c141779f363c": {
+    "title": "Stagiaire chargé.e du suivi de projets culturels F/H",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=6a29368b3cf93162": {
+    "title": "Chargé·e de Communication et d'Accompagnement Digital H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=3db6b9559cdf6fe7": {
+    "title": "Chef de Projet Senior Communication Interne H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4502515353": {
+    "title": "CDD - Chargé(e) de communication externe et médias H/F",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4503962379": {
+    "title": "Coordinateur evenementiel H/F",
+    "category": "Événementiel",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4503469783": {
+    "title": "Video Ads Producer",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=907a2c74e256dd86": {
+    "title": "VENDEUR(SE) WEEK-END H/F — CDI 24 H",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=e993f8d878bc2a94": {
+    "title": "Athlete Nike (Vendeur.se en magasin) – H / F – CDD 35h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4502919378": {
+    "title": "Vendeur Conseil - Matériel Médical H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4502919392": {
+    "title": "Vendeur Conseil - Matériel Médical H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4502909769": {
+    "title": "Conseiller de Vente CDI H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4503952907": {
+    "title": "Conseiller de Vente H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=19e939797fa15a26": {
+    "title": "RECEPTIONNISTE POLYVALENT HOTELLERIE",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=108bf306a3d2a855": {
+    "title": "Réceptionniste polyvalent CDD/ Extra H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=38460eadd34f3a21": {
+    "title": "RECEPTIONNISTE H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=7f0173868c95f12d": {
+    "title": "Équipier polyvalent de restauration rapide H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=8351af4e1f37c5fb": {
+    "title": "Employé polyvalent en restauration rapide H/F - CDD",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=6616e538b69eafc4": {
+    "title": "Job Etudiant Restauration rapide WEEK-END H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-18"
