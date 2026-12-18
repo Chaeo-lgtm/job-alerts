@@ -1,52 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=665a598a8cb48f45": {
-    "title": "Conseiller de vente F/H/N - CDD Temps partiel",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=a7391cc5558d4fc5": {
-    "title": "Conseiller.e de Vente CDD Noël",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=436966154a1f55c9": {
-    "title": "Conseiller de vente f/h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=b01c92b8f7276f4a": {
-    "title": "VENDEUR 25H CDD (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=55543dec8ee5333b": {
-    "title": "CDD hiver Vendeur-se Temps Plein de Décembre à mi Février",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://fr.indeed.com/viewjob?jk=8625a3d857d3676c": {
-    "title": "CDD 28h Vendeur F/H Levi's - Saint-Lazare",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4478682918": {
-    "title": "Vendeur F/H",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
-  "https://www.linkedin.com/jobs/view/4480477144": {
-    "title": "Conseiller de vente (H/F) CDI 35h - La Défense",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-20"
-  },
   "https://www.linkedin.com/jobs/view/4481563560": {
     "title": "Vendeur(euse) en CDI 35H",
     "category": "Vente",
@@ -29998,5 +29950,53 @@
     "category": "Accueil / réception",
     "source": "Linkedin",
     "first_seen": "2026-12-17"
+  },
+  "https://fr.indeed.com/viewjob?jk=195a383240c5002b": {
+    "title": "Stagiaire Chargé.e d'études sur le patrimoine géré par le dpt des édifices culturels et historiques",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4503774045": {
+    "title": "Couteau suisse - Création de contenu et des réseaux sociaux",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=6caf617edda39709": {
+    "title": "Assistant(e) Événementiel – Créa, Production & Exécution",
+    "category": "Événementiel",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=c22eb7ac08346ac4": {
+    "title": "Vendeur polyvalent en magasin Bio H/F 25h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=b9cff154414bc399": {
+    "title": "Vendeur (H/F)",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=a9afdb61443d053a": {
+    "title": "Receptioniste de nuit H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=43d912460a18f7b0": {
+    "title": "Serveur en salle H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
+  },
+  "https://fr.indeed.com/viewjob?jk=f15926e0fa0804a9": {
+    "title": "EMPLOYE POLYVALENT RESTAURATION",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-18"
   }
 }
