@@ -1,64 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=a1a5c712d960ac20": {
-    "title": "Un.e stagiaire actions culturelles pour l'accessibilité et les publics du champ social F/H",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=10132aeb985f297c": {
-    "title": "Un.e stagiaire médiation culturelle et développements de publics F/H",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4479410288": {
-    "title": "Agent-e de bibliothèques",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482100810": {
-    "title": "Chargé de communication externe F/H",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482102209": {
-    "title": "Chargé de communication externe F/H",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4480796324": {
-    "title": "Coordinateur.rice de campagnes de communication",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482123106": {
-    "title": "Stratège contenu",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=79c54d15ea4ecdc8": {
-    "title": "Conseiller de Vente H/F – Lafayette Haussmann | 35h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=2c097fbf76384268": {
-    "title": "Conseiller(ère) de vente - 25h CDI h/f/x",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=aba7149bd98c9335": {
-    "title": "Conseiller de Vente H/F – Paris Beaugrenelle | 16-24h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
   "https://fr.indeed.com/viewjob?jk=f6e5ac472dd29f48": {
     "title": "Conseiller de Vente CDD Noël H/F – Paris Beaugrenelle | 35h",
     "category": "Vente",
@@ -22812,7 +22752,7 @@
     "first_seen": "2026-12-03"
   },
   "https://www.linkedin.com/jobs/view/4497812101": {
-    "title": "Conseiller de Vente 13h H/F - Paris",
+    "title": "Conseiller·ère de vente 13h – H/F- Paris",
     "category": "Vente",
     "source": "Linkedin",
     "first_seen": "2026-12-03"
@@ -27397,7 +27337,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=9f450b421816eeb3": {
     "title": "Vendeur·se / Serveur·se (H/F)",
-    "category": "Restauration (service)",
+    "category": "Vente",
     "source": "Indeed",
     "first_seen": "2026-12-14"
   },
@@ -29997,6 +29937,66 @@
     "title": "Réceptionniste H/F - CDI",
     "category": "Accueil / réception",
     "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=3b0b7821674fb9e9": {
+    "title": "ASBM - section jeunesse - référent actu à la médiathèque Françoise Sagan F/H",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=203c00cb6c7ca5fd": {
+    "title": "Chargé(e) événementiel opérationnel F/H",
+    "category": "Événementiel",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4503310860": {
+    "title": "Bénévolat : Je prends des photos lors d'une soirée pour une association solidaire le 23 février 2027",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=29833df4e79bb7de": {
+    "title": "Vendeur polyvalent 35H (F/H) - CDI Temps plein",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4480356738": {
+    "title": "Conseiller ventes/Conseillère ventes",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4504321003": {
+    "title": "Hôte(sse) d’accueil - Concession Automobile",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4504328136": {
+    "title": "CDI - HÔTE.SSE D’ACCUEIL MULTI SITES - 35h à 40h – PARIS",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4503304132": {
+    "title": "Vendeur polyvalent 35H (F/H) - CDI Temps plein",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4502006993": {
+    "title": "Agent technique polyvalent",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=2d588a4e9dbd71da": {
+    "title": "Serveuse/Cheffe de rang H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
     "first_seen": "2026-12-19"
   }
 }
