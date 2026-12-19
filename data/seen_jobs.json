@@ -1,34 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=f6e5ac472dd29f48": {
-    "title": "Conseiller de Vente CDD Noël H/F – Paris Beaugrenelle | 35h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=8a31adc40d7aa2f3": {
-    "title": "Conseiller de vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4480790998": {
-    "title": "VENDEUR/EUSE POLYVALENT \\\\ CDI 35H",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4481112136": {
-    "title": "Conseiller de vente (H/F) CDI 35h - Le Marais",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4458055642": {
-    "title": "Vendeur (H/F) en magasin - Bonneuil - CDI 35h",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
   "https://www.linkedin.com/jobs/view/4480582279": {
     "title": "Vendeur Conseil Aménagement Extérieur H/F",
     "category": "Vente",
@@ -27337,7 +27307,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=9f450b421816eeb3": {
     "title": "Vendeur·se / Serveur·se (H/F)",
-    "category": "Vente",
+    "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-14"
   },
@@ -28201,7 +28171,7 @@
   },
   "https://www.linkedin.com/jobs/view/4502643727": {
     "title": "EMPLOYE POLYVALENT DE RESTAURATION H/F",
-    "category": "Équipier polyvalent",
+    "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-16"
   },
@@ -29997,6 +29967,36 @@
     "title": "Serveuse/Cheffe de rang H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=b8deed9068157172": {
+    "title": "Chargé de Relations Presse et Communication Éditoriale 26-27 H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=317c0855758276c2": {
+    "title": "Community Manager FREELANCE - L'ARC CLUB",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4494442708": {
+    "title": "DIGITAL CONTENT ART DIRECTOR (F/M/X)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=2a5d26e0ea3256ab": {
+    "title": "Vendeur(se) en salon de thé / pâtisserie / Odette / JOB ETUDIANT",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4503352779": {
+    "title": "Conseiller de Vente CDI H/F",
+    "category": "Vente",
+    "source": "Linkedin",
     "first_seen": "2026-12-19"
   }
 }
