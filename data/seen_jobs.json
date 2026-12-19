@@ -1,34 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4480582279": {
-    "title": "Vendeur Conseil Aménagement Extérieur H/F",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=f21851661993d9e5": {
-    "title": "Conseiller de vente (H/F) CDI 35h - Abbesses",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4468212398": {
-    "title": "Vendeur conseil B2C / B2B",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=9feff74ad7b229a5": {
-    "title": "Réceptionniste Extra H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=2088396422c7793d": {
-    "title": "Réceptionniste de Nuit (F/H)-Le Château des Fleurs",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
   "https://fr.indeed.com/viewjob?jk=f24ecf35d79dfd2e": {
     "title": "Réceptionniste en hôtellerie - Night shift",
     "category": "Accueil / réception",
@@ -27307,7 +27277,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=9f450b421816eeb3": {
     "title": "Vendeur·se / Serveur·se (H/F)",
-    "category": "Restauration (service)",
+    "category": "Vente",
     "source": "Indeed",
     "first_seen": "2026-12-14"
   },
@@ -28171,7 +28141,7 @@
   },
   "https://www.linkedin.com/jobs/view/4502643727": {
     "title": "EMPLOYE POLYVALENT DE RESTAURATION H/F",
-    "category": "Restauration (service)",
+    "category": "Équipier polyvalent",
     "source": "Linkedin",
     "first_seen": "2026-12-16"
   },
@@ -29997,6 +29967,36 @@
     "title": "Conseiller de Vente CDI H/F",
     "category": "Vente",
     "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4498567325": {
+    "title": "Chef de projet éditorial Social Media (H/F) pour un média audiovisuel jeunesse",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4504138836": {
+    "title": "Conseiller communication stratégique - adjoint à la cheffe de pôle (F/H)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4479152224": {
+    "title": "RETOUCHEUR STUDIO PHOTO HIGH-END",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=4ec0a3fe3fe31081": {
+    "title": "Conseiller(ère) de Vente H/F – Levi’s® Italie 2",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=c8be9d2cab85d845": {
+    "title": "Serveur en restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
     "first_seen": "2026-12-19"
   }
 }
