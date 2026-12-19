@@ -1,76 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=1fbc6a765fb2ec8d": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=811dd1cf026af9b5": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=56d2d74eefae8f2e": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4478999113": {
-    "title": "Hôte/hôtesse d'accueil CDI 40h - Automobile de luxe",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=85483349d06cfca0": {
-    "title": "Chargé(e) services généraux/accueil",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=fe985b7e5b75cf5d": {
-    "title": "Leader Réception",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=c52b1ecf63080da9": {
-    "title": "Receptioniste de nuit H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84649049.html": {
-    "title": "Réceptionniste - Secteur du Luxe H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=25bcc461f6fb00af": {
-    "title": "Serveur/Barman H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=6c189a08a3105ee5": {
-    "title": "Employé polyvalent en restauration rapide H/F (30H)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=da33d2605fa156a2": {
-    "title": "Médiatrice LSF [108043]",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=77556de433ecbc2f": {
-    "title": "Médiatrice LSF",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
   "https://fr.indeed.com/viewjob?jk=a1a5c712d960ac20": {
     "title": "Un.e stagiaire actions culturelles pour l'accessibilité et les publics du champ social F/H",
     "category": "Médiation culturelle / bibliothèque",
@@ -29998,5 +29926,77 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-18"
+  },
+  "https://www.linkedin.com/jobs/view/4501183062": {
+    "title": "Event & Culture Executive - Rabanne",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=dde9006fe18cab0f": {
+    "title": "Agent de médiathèque en secteur Image, Son et Numérique F/H - EC158781",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=7d284e99ef2b1ba6": {
+    "title": "Chargé(e) événementiel opérationnel F/H Paris Unbefristeter Vertrag Communication",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4502439758": {
+    "title": "Chargé(e) de communication (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4502518880": {
+    "title": "Chargé(e) de Projets RH - Communication & Attractivité H/F/X",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4502951060": {
+    "title": "ASSISTANT COMMUNICATION (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4503222765": {
+    "title": "CHEF DE PROJET INFLUENCE & CONTENUS L’ORÉALISTAR (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4502968362": {
+    "title": "Technicien Impression & Installation Événementielle H/F",
+    "category": "Événementiel",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=80467dd82c32b04e": {
+    "title": "Graphiste (F/H) - CDD",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=3d36a0eb6d8b0d9c": {
+    "title": "Agent d'accueil (H/F/N)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=11636daac3abdae7": {
+    "title": "Hôte d'accueil (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://www.linkedin.com/jobs/view/4502996645": {
+    "title": "Réceptionniste H/F - CDI",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-19"
   }
 }
