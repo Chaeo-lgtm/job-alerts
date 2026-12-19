@@ -1,22 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=f24ecf35d79dfd2e": {
-    "title": "Réceptionniste en hôtellerie - Night shift",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482098465": {
-    "title": "Réceptionniste H/F (CDI 35H à pourvoir le 04/12/2026)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482095371": {
-    "title": "Réceptionniste de nuit H/F",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
   "https://www.linkedin.com/jobs/view/4481100179": {
     "title": "FR - Réceptionniste (H/F/X)",
     "category": "Accueil / réception",
@@ -29995,6 +29977,24 @@
   },
   "https://fr.indeed.com/viewjob?jk=c8be9d2cab85d845": {
     "title": "Serveur en restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=591e6691d35a5e32": {
+    "title": "Chargé(e) de Projets RH - Communication & Attractivité H/F/X",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=43ffc0eac9732f28": {
+    "title": "Serveur petits-déjeuners - CDD F/H",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=783df8374c5b7c3b": {
+    "title": "Employé/e polyvalent/e de restauration rapide",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-19"
