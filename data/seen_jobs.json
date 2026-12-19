@@ -1,28 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4481100179": {
-    "title": "FR - Réceptionniste (H/F/X)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84651363.html": {
-    "title": "Hôte d'Accueil H/FAngélina",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=a1bc8c047a3692e3": {
-    "title": "HOTE(SSE) D’ACCUEIL H/F – CDI – TEMPS PARTIEL - 14h-19h - BOULOGNE BILLANCOURT",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=d5a5aa8be919a374": {
-    "title": "HOTE DE CAISSE/ACCUEIL (H/F) EXPERIENCE EXIGEE",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
   "https://fr.indeed.com/viewjob?jk=aba22b93fa57057e": {
     "title": "Equipier Polyvalent de Restauration en Cafétéria H/F",
     "category": "Équipier polyvalent",
@@ -27259,7 +27235,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=9f450b421816eeb3": {
     "title": "Vendeur·se / Serveur·se (H/F)",
-    "category": "Vente",
+    "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-14"
   },
@@ -29995,6 +29971,30 @@
   },
   "https://fr.indeed.com/viewjob?jk=783df8374c5b7c3b": {
     "title": "Employé/e polyvalent/e de restauration rapide",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=271d7f4cdbbd690f": {
+    "title": "Vendeur/se polyvalent/e",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=4a0dad3a846f0f2d": {
+    "title": "Vendeur H/F - MARCHE NOEL LES CHAMPS ELYSEES 25/12 AU 4/01",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=d7fe74022d97c929": {
+    "title": "Barman/Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=fe343ad52e09738d": {
+    "title": "Employé polyvalent de restauration (H/F) - CDI PAM S4",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-19"
