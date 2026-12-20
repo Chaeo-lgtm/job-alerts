@@ -1,16 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=aba22b93fa57057e": {
-    "title": "Equipier Polyvalent de Restauration en Cafétéria H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=de2630955152db2c": {
-    "title": "Equipier Polyvalent 35H (H/F)",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
   "https://fr.indeed.com/viewjob?jk=5c29811f239a4f44": {
     "title": "Serveur H/F",
     "category": "Restauration (service)",
@@ -27235,7 +27223,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=9f450b421816eeb3": {
     "title": "Vendeur·se / Serveur·se (H/F)",
-    "category": "Vente",
+    "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-14"
   },
@@ -29998,5 +29986,17 @@
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-19"
+  },
+  "https://fr.indeed.com/viewjob?jk=22bb9c33c2e90def": {
+    "title": "Conseiller en boutique - Paris Vaugirard- h/f",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=a19ce3e3bb8673ba": {
+    "title": "Serveuse/Serveur de restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
   }
 }
