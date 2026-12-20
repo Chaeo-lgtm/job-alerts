@@ -1,28 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=5c29811f239a4f44": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=f7e8d2f64a839de0": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=a234e93156fb1773": {
-    "title": "Commis(e) de salle",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4480794277": {
-    "title": "Serveur (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
   "https://www.linkedin.com/jobs/view/4482078023": {
     "title": "Serveur/se CDI 39H F/H",
     "category": "Restauration (service)",
@@ -29996,6 +29972,30 @@
   "https://fr.indeed.com/viewjob?jk=a19ce3e3bb8673ba": {
     "title": "Serveuse/Serveur de restauration H/F",
     "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=00db4b5903d644f8": {
+    "title": "Community Manager H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=1118acb6d21a49e7": {
+    "title": "Vendeur/Vendeuse - Boulangerie H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://www.linkedin.com/jobs/view/4504500815": {
+    "title": "Conseiller ventes",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=eaf389984c016ecb": {
+    "title": "Réceptionniste de Nuit en Hôtellerie H/F",
+    "category": "Accueil / réception",
     "source": "Indeed",
     "first_seen": "2026-12-20"
   }
