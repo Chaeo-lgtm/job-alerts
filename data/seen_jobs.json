@@ -1,64 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4482078023": {
-    "title": "Serveur/se CDI 39H F/H",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4481117784": {
-    "title": "Employé Polyvalent de Restauration (F/H)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4481128243": {
-    "title": "Employé Polyvalent de Restauration (F/H) - Puteaux",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=07dd5afc3f751945": {
-    "title": "Chargé(e) de Communication H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=e49cef5e45d1cadc": {
-    "title": "Chargé de Communication et Marketing Opérationnel - Paris 12E H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=6495c0fbcb815363": {
-    "title": "Chargé de communication externe F/H",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=d21163586c78a3a8": {
-    "title": "Chargé de Communication et Projets RH H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=530dbee9028e464a": {
-    "title": "Chargé de communication externe F/H",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482153081": {
-    "title": "Chargé de Communication et Projets RH H/F",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4482143246": {
-    "title": "Un(e) Chargé(e) de communication et de contenus éditoriaux agricoles",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84657293.html": {
     "title": "Chargé de Communication et Événementiel H/FVirtus Recrutement",
     "category": "Communication / création de contenu",
@@ -29996,6 +29936,66 @@
   "https://fr.indeed.com/viewjob?jk=eaf389984c016ecb": {
     "title": "Réceptionniste de Nuit en Hôtellerie H/F",
     "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=3a0491aee3e91482": {
+    "title": "MEDIATEUR-TRICE INTERCULTUREL(LE) ET DU FAIT RELIGIEUX H/F",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://www.linkedin.com/jobs/view/4503995776": {
+    "title": "Service Civique : Agent d'accueil au sein du Musée de la Préfecture de Police de Paris",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=b118f80c918d7ea7": {
+    "title": "Chargé de Communication Digitale H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=901e099e998e906f": {
+    "title": "Vendeur à temps plein 35h en Boulangerie Anti-Gaspi",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://www.linkedin.com/jobs/view/4502824609": {
+    "title": "Conseiller(e) de vente",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=4d4f33ae858c698a": {
+    "title": "Conseiller(ère) de vente CDI 21h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://www.linkedin.com/jobs/view/4491195741": {
+    "title": "Conseiller de vente Paris (H/F)",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=61b1049dff080f8e": {
+    "title": "Agent d'accueil H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=61c19ce765e114fd": {
+    "title": "Hote d'accueil H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=11e86077666390c9": {
+    "title": "Serveur/vendeur polyvalent.e salon de thé H/F 15H",
+    "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-20"
   }
