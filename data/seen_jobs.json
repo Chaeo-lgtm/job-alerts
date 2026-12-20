@@ -1,16 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84657293.html": {
-    "title": "Chargé de Communication et Événementiel H/FVirtus Recrutement",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-21"
-  },
-  "https://www.linkedin.com/jobs/view/4478613504": {
-    "title": "EU digital marketing & communication specialist (m/w/d)",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
   "https://www.linkedin.com/jobs/view/4482128654": {
     "title": "Coordinateur congrès et événements F/H",
     "category": "Événementiel",
@@ -29995,6 +29983,18 @@
   },
   "https://fr.indeed.com/viewjob?jk=11e86077666390c9": {
     "title": "Serveur/vendeur polyvalent.e salon de thé H/F 15H",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=01be5a4788fbf2fd": {
+    "title": "Serveur/se en restauration",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=d739f2a227d65cca": {
+    "title": "Job étudiant - Serveur/Serveuse",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-20"
