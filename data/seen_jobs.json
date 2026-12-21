@@ -1,46 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4482128654": {
-    "title": "Coordinateur congrès et événements F/H",
-    "category": "Événementiel",
-    "source": "Linkedin",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=ae0179afa1dcc8b9": {
-    "title": "Assistant(e) graphiste & fiches produits PrestaShop",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=0c6b46102f95e097": {
-    "title": "Conseiller de vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=d515afe005118106": {
-    "title": "Conseiller de vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=9af08f9bebfbfb12": {
-    "title": "Conseiller de vente (H/F) CDI 21h - Abbesses",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=a7c678a95ae07828": {
-    "title": "Vendeur Sport Running F/H",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
-  "https://fr.indeed.com/viewjob?jk=334f438b4d11392e": {
-    "title": "Conseiller(ère) de vente – Beauté & Cosmétiques (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-21"
-  },
   "https://fr.indeed.com/viewjob?jk=c475634233476d01": {
     "title": "Conseiller de vente H/F",
     "category": "Vente",
@@ -29983,7 +29941,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=11e86077666390c9": {
     "title": "Serveur/vendeur polyvalent.e salon de thé H/F 15H",
-    "category": "Restauration (service)",
+    "category": "Vente",
     "source": "Indeed",
     "first_seen": "2026-12-20"
   },
@@ -29998,5 +29956,47 @@
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-20"
+  },
+  "https://fr.indeed.com/viewjob?jk=6efcca7dd3744bb2": {
+    "title": "Chargé de Communication H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
+  },
+  "https://fr.indeed.com/viewjob?jk=866e2d4f80d4bf7c": {
+    "title": "Créateur - Créatrice de Contenu - Ventes Live Tiktok H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
+  },
+  "https://fr.indeed.com/viewjob?jk=a664e3965caa664f": {
+    "title": "Conseiller ou une conseillère de vente à Paris",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
+  },
+  "https://fr.indeed.com/viewjob?jk=fc66fb8fe5922742": {
+    "title": "Réceptionniste de JOUR - Hôtel 4* & Spa",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
+  },
+  "https://fr.indeed.com/viewjob?jk=fbc65ade4b14c8f5": {
+    "title": "Hôte(sse) d’accueil - Concession Automobile",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
+  },
+  "https://fr.indeed.com/viewjob?jk=84b839987bf61bf1": {
+    "title": "Serveur en extra H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
+  },
+  "https://fr.indeed.com/viewjob?jk=3800274c778b5a9c": {
+    "title": "CDD 4 Mois Employé(e) Polyvalent(e) – Loisirs, Bar & Salle",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-21"
   }
 }
