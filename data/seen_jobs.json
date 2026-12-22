@@ -1,64 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84704737.html": {
-    "title": "Assistant Communication H/FActual group",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-22"
-  },
-  "https://fr.indeed.com/viewjob?jk=74adcb3396715271": {
-    "title": "Hôte(sse) polyvalent(e) — accueil, billetterie et boutique",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-22"
-  },
-  "https://fr.indeed.com/viewjob?jk=d71802ce7c058bf1": {
-    "title": "Gestionnaire billetterie Racing 92",
-    "category": "Événementiel",
-    "source": "Indeed",
-    "first_seen": "2026-10-22"
-  },
-  "https://www.linkedin.com/jobs/view/4480047508": {
-    "title": "Gestionnaire billetterie Racing 92",
-    "category": "Événementiel",
-    "source": "Linkedin",
-    "first_seen": "2026-10-22"
-  },
-  "https://fr.indeed.com/viewjob?jk=df7f6f5d85f95eca": {
-    "title": "CDI 24H PHOTOGRAPHE VENDEUR (H/F) BATEAUX",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Indeed",
-    "first_seen": "2026-10-22"
-  },
-  "https://fr.indeed.com/viewjob?jk=ce13639d07bf3af9": {
-    "title": "Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-22"
-  },
-  "https://fr.indeed.com/viewjob?jk=2d719ef89f7ad478": {
-    "title": "Conseiller de vente (h/f)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-22"
-  },
-  "https://www.linkedin.com/jobs/view/4481369482": {
-    "title": "VENDEUR(SE)",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-22"
-  },
-  "https://www.linkedin.com/jobs/view/4481380287": {
-    "title": "VENDEUR H/F",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-22"
-  },
-  "https://www.linkedin.com/jobs/view/4481157202": {
-    "title": "Vendeur polyvalent (H/F)",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-22"
-  },
   "https://www.linkedin.com/jobs/view/4478296244": {
     "title": "Vendeur F/H",
     "category": "Vente",
@@ -29754,7 +29694,7 @@
     "first_seen": "2026-12-21"
   },
   "https://fr.indeed.com/viewjob?jk=fa990e7509b19a86": {
-    "title": "EMPLOYE POLYVALENT RESTAURATION",
+    "title": "Employé Polyvalent de Restauration - It Trattoria H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-21"
@@ -29998,5 +29938,65 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-21"
+  },
+  "https://www.linkedin.com/jobs/view/4504864895": {
+    "title": "Médiateur social / Médiatrice sociale",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-22"
+  },
+  "https://fr.indeed.com/viewjob?jk=435278c79b86a63e": {
+    "title": "ASSISTANT(E) BILLETTERIE - CDD temps partiel - H/F",
+    "category": "Événementiel",
+    "source": "Indeed",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.linkedin.com/jobs/view/4504077728": {
+    "title": "Technicien Courant Faible (Vidéosurveillance, Alarme et Contrôle d'Accès)",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.linkedin.com/jobs/view/4505112276": {
+    "title": "Photography Assistant",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.linkedin.com/jobs/view/4504064952": {
+    "title": "Conseiller de vente (H/F) CDI 35h - Saint Antoine",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-22"
+  },
+  "https://fr.indeed.com/viewjob?jk=d3fdf81efbb5c890": {
+    "title": "Réceptionniste de nuit H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-22"
+  },
+  "https://fr.indeed.com/viewjob?jk=9dc6658ed974b734": {
+    "title": "Hôte(sse) d’accueil - [secteur de la grande distribution]",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-22"
+  },
+  "https://www.linkedin.com/jobs/view/4504094673": {
+    "title": "Employé Polyvalent - Réception (H/F) - RUNGIS BUDGET SO ECO",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-22"
+  },
+  "https://fr.indeed.com/viewjob?jk=8d8cdf5d6774c51e": {
+    "title": "Serveur/Serveuse H/F - service du midi",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-22"
+  },
+  "https://fr.indeed.com/viewjob?jk=3a2d51ece99a704d": {
+    "title": "Barista / Employé Polyvalent de Restauration H/F - Starbucks",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-22"
   }
 }
