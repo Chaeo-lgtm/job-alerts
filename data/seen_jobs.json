@@ -1,70 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=fd6a5e2cb4663d4d": {
-    "title": "Content Marketing & Communication Intern",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-23"
-  },
-  "https://www.linkedin.com/jobs/view/4482495968": {
-    "title": "Cadreur.se / Monteur.se - production audiovisuelle",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-23"
-  },
-  "https://www.linkedin.com/jobs/view/4482488974": {
-    "title": "Conseiller de Vente F/H - CDI - Soufflot",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-23"
-  },
-  "https://www.linkedin.com/jobs/view/4482708717": {
-    "title": "VENDEUR CONSEIL - CDI H/F - TEMPS PLEIN",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-23"
-  },
-  "https://fr.indeed.com/viewjob?jk=2c0f72c6d9544e0f": {
-    "title": "conseiller·ère de vente f/h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-23"
-  },
-  "https://fr.indeed.com/viewjob?jk=5cd1c179070f42cf": {
-    "title": "CDI 35H - Vendeur (h/f/x) - Petit Bateau Paris Vavin !",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-23"
-  },
-  "https://fr.indeed.com/viewjob?jk=8a11e81eba5dcf7e": {
-    "title": "Agent d'accueil H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-23"
-  },
-  "https://fr.indeed.com/viewjob?jk=de0125d2e052cbfb": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-23"
-  },
-  "https://fr.indeed.com/viewjob?jk=93d2d392d48d05db": {
-    "title": "CDD Agent d'accueil - MDS de Roissy F/H",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-23"
-  },
-  "https://www.linkedin.com/jobs/view/4482712611": {
-    "title": "Réceptionniste tournant (H/F/X) NUIT ET JOUR",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-23"
-  },
-  "https://www.linkedin.com/jobs/view/4482497391": {
-    "title": "Réceptionniste de Nuit",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-23"
-  },
   "https://fr.indeed.com/viewjob?jk=fdf115f745e47405": {
     "title": "Serveur Serveuse H/F",
     "category": "Restauration (service)",
@@ -29998,5 +29932,71 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-22"
+  },
+  "https://www.linkedin.com/jobs/view/4504638211": {
+    "title": "Chargé-e de développement culturel (H/F)",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-23"
+  },
+  "https://fr.indeed.com/viewjob?jk=d2301213784551c4": {
+    "title": "Créateur - Créatrice de contenus F/H",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-23"
+  },
+  "https://www.linkedin.com/jobs/view/4505479958": {
+    "title": "Assistant évènementiel et communication interne F/H",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-23"
+  },
+  "https://fr.indeed.com/viewjob?jk=295794e638e37a15": {
+    "title": "CDD - Vendeur en animalerie H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-23"
+  },
+  "https://fr.indeed.com/viewjob?jk=b8a472ac5b8851dd": {
+    "title": "Vendeur polyvalent H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-23"
+  },
+  "https://fr.indeed.com/viewjob?jk=8c81a6a6bc65e3a8": {
+    "title": "Poste de vente pour le 23 et 24 décembre",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-23"
+  },
+  "https://www.linkedin.com/jobs/view/4503572263": {
+    "title": "Réceptionniste F/H",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-23"
+  },
+  "https://www.linkedin.com/jobs/view/4504631577": {
+    "title": "Réceptionniste de Nuit (F/H)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-23"
+  },
+  "https://www.linkedin.com/jobs/view/4504629535": {
+    "title": "Réceptionniste F/H - Hôtel Royal Garden Champs-Elysées",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-23"
+  },
+  "https://fr.indeed.com/viewjob?jk=79dfa7d8c1bac71b": {
+    "title": "Réceptionniste Spa",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-23"
+  },
+  "https://fr.indeed.com/viewjob?jk=49a0af80ee31b578": {
+    "title": "Employé/e polyvalent/e de restauration",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-23"
   }
 }
