@@ -1,76 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=400d50e14fc4b25e": {
-    "title": "Chef(fe) de réception F/H",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84695812.html": {
-    "title": "Réceptionniste en Hôtellerie - Roissy H/FBruce",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=a6a167b8a3d1f36d": {
-    "title": "Équipier Polyvalent de Restauration H/F - BIG FERNAND - Paris Gare de Lyon",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482342879": {
-    "title": "Chargé des actions artistiques, culturelles et dvlpt des publics (H/F)",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4480696712": {
-    "title": "Communications, Brand & Events Lead",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4481006435": {
-    "title": "Communications, Brand & Events Lead",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482318233": {
-    "title": "Community manager H/F - Paris",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=0f86407be5ec1a7a": {
-    "title": "Styliste Infographiste F/H",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=d72e97e2dcdfde4a": {
-    "title": "Agent d'accueil H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=37abc52e08c6eb47": {
-    "title": "Hôte(sse) d’accueil - Acteur majeur du secteur des boissons alcoolisées",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4480668877": {
-    "title": "Hôte / hôtesse d'accueil standardiste",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=5d2eedbb4b02bd2a": {
-    "title": "Réceptionniste, veilleur de nuit H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
   "https://fr.indeed.com/viewjob?jk=14d3a73ce209b472": {
     "title": "Équipier polyvalent de restauration rapide H/F",
     "category": "Équipier polyvalent",
@@ -29838,7 +29766,7 @@
     "first_seen": "2026-12-24"
   },
   "https://www.linkedin.com/jobs/view/4506156607": {
-    "title": "Chef.fe de projet communication",
+    "title": "Chef·fe de projet communication",
     "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-24"
@@ -29997,6 +29925,78 @@
     "title": "Serveur (H/F) restauration traditionnelle, HORAIRES EN COUPURE",
     "category": "Restauration (service)",
     "source": "Linkedin",
+    "first_seen": "2026-12-24"
+  },
+  "https://www.linkedin.com/jobs/view/4506309404": {
+    "title": "Chargé de communication et de médiation scientifique de la MSH Paris-Saclay (H/F)",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-24"
+  },
+  "https://www.linkedin.com/jobs/view/4506310206": {
+    "title": "Chargé de communication et de médiation scientifique de la MSH Paris-Saclay (H/F)",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=ac72bdd3fc9418e2": {
+    "title": "Assistant évènementiel et communication interne H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=279ef2127d7821df": {
+    "title": "Chargé d’animation et de communication réseau H/F/X",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://www.linkedin.com/jobs/view/4504951772": {
+    "title": "Chef(fe) de projet communication sénior H/F",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=fcf94a5e81c23b2b": {
+    "title": "Social Media Manager & Content Creator F/H/X",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=3fa514cf56fd2711": {
+    "title": "Social Media Manager confirmé en CDI",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://www.linkedin.com/jobs/view/4504215528": {
+    "title": "Social Media Manager & Content Creator F/H/X",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=96d787f0b99ecae5": {
+    "title": "AGENT DE RESTAURATION POLYVALENT [112985]",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=df6b4d407081325c": {
+    "title": "Equipière polyvalente en restauration rapide H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=be6d908908c8445c": {
+    "title": "Equipier Polyvalent 35H (H/F) CDD",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=a98f2a165fe1471c": {
+    "title": "Commis de salle (H/F)",
+    "category": "Restauration (service)",
+    "source": "Indeed",
     "first_seen": "2026-12-24"
   }
 }
