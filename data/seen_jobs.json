@@ -1,64 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=8431e97466fe091c": {
-    "title": "Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482635876": {
-    "title": "Réceptionniste de jour (F/H/X) -  Temps plein 38h30",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4483331905": {
-    "title": "Receptionnist",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482651147": {
-    "title": "RECEPTIONNISTE HOTEL (H/F)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=ee8303663d9b192c": {
-    "title": "Hote d'accueil H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=2b167195035948e5": {
-    "title": "Serveur/vendeur polyvalent.e salon de thé H/F TEMPS PARTIEL WEEKEND",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482636979": {
-    "title": "Serveur / Serveuse de restaurant",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482661027": {
-    "title": "Serveur / Serveuse de restaurant",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482654179": {
-    "title": "Serveur / Serveuse (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482652137": {
-    "title": "Serveur / Serveuse (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
   "https://www.linkedin.com/jobs/view/4482369077": {
     "title": "Serveur / Serveuse (H/F)",
     "category": "Restauration (service)",
@@ -28123,7 +28063,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=11e86077666390c9": {
     "title": "Serveur/vendeur polyvalent.e salon de thé H/F 15H",
-    "category": "Restauration (service)",
+    "category": "Vente",
     "source": "Indeed",
     "first_seen": "2026-12-20"
   },
@@ -29995,6 +29935,66 @@
   },
   "https://fr.indeed.com/viewjob?jk=6ab369898e787f1c": {
     "title": "Employé de restauration collective",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4504265023": {
+    "title": "Partnerships & Community Coordinator (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4504905247": {
+    "title": "Programmeur Audiovisuel H/F",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505249210": {
+    "title": "Conseiller de Vente CDI H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505243863": {
+    "title": "Vendeur / Vendeuse (H/F)",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4502554229": {
+    "title": "CDI - Conseiller de Vente en Joaillerie F/H",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505256133": {
+    "title": "Réceptionniste night H/F - CDI",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=d69edd52ad66d595": {
+    "title": "Equipier polyvalent restauration disponible immédiatement et tous les jours, pour travailler de nuit",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=f9d986f8a633e5a5": {
+    "title": "Serveur CDI H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=a66cc85f2c885d50": {
+    "title": "Serveur polyvalent H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=94a6c7353bc1fb97": {
+    "title": "Serveur/se",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-25"
