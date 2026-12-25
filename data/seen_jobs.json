@@ -1,46 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=14d3a73ce209b472": {
-    "title": "Équipier polyvalent de restauration rapide H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=e2b11d54245c1fbf": {
-    "title": "Serveur.euse H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=61ef7ab2522ab493": {
-    "title": "Vendeur (H/F)- cdi 35h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=f60e3aca23d89662": {
-    "title": "Equipier polyvalent de restauration",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=937518603a1c8f9b": {
-    "title": "Serveur en restauration H/F - Restaurant Italien",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482397150": {
-    "title": "Commis de salle (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482652136": {
-    "title": "un animateur socioculturelle auprès d'enfant dans un espace de vie sociale (H/F)",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
   "https://www.linkedin.com/jobs/view/4482657071": {
     "title": "Référent de médiation sociale et culturelle de proximité (H/F)",
     "category": "Médiation culturelle / bibliothèque",
@@ -29998,5 +29956,47 @@
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-24"
+  },
+  "https://fr.indeed.com/viewjob?jk=8e04bdf69154e4a5": {
+    "title": "Chargé(e) de Communication – Communication interne & engagement collaborateurs pour le site de Buc (78)",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4506328201": {
+    "title": "Chargé de Communication / relations médias Défense et Sécurité H/F",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4503510660": {
+    "title": "Chargé.e de communication (social media)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=806e4e57ff040947": {
+    "title": "Vendeur F/H",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=680dcb82f23c4983": {
+    "title": "Conseiller·ère de vente (H/F) - CDI 15h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4506189558": {
+    "title": "Hôte de caisse et d’Accueil",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=5017ef91c14b7954": {
+    "title": "SERVEUR / SERVEUSE – CDI",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
   }
 }
