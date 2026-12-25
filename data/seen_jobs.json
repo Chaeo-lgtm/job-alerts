@@ -1,94 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4482369077": {
-    "title": "Serveur / Serveuse (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482361916": {
-    "title": "Serveur/se CDI 39H F/H - HGI Paris La villette",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482368180": {
-    "title": "Serveur - Restaurant gastronomique (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482392249": {
-    "title": "Serveur / Serveuse de restaurant (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482351505": {
-    "title": "SERVEUR/SERVEUSE (H/F)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482646257": {
-    "title": "Chargé de communication et événementiel - CDI (H/F)",
-    "category": "Événementiel",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=860252b124358306": {
-    "title": "Conseiller de vente - secteur Maison - F/H - CDI 21H",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=8a634428c4043b48": {
-    "title": "Conseiller(ère) de vente en cosmétique H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=deda37efd608bd46": {
-    "title": "Conseiller.e de Vente La Défense H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482362270": {
-    "title": "Hôte(sse) d'accueil 2500€ - 2700€ Net avec pourboires F/H - Scandito",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=7b50f87eb21ca788": {
-    "title": "Réceptionniste de jour H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4483351185": {
-    "title": "Employé Libre-Service Polyvalent",
-    "category": "Équipier polyvalent",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=f6f14d1ec789020b": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=fd14d60aba6577b6": {
-    "title": "Serveur / Serveuse (H/F) – CDI Temps partiel 24 h – Clamart (92)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=c749890c2dae5319": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
   "https://www.linkedin.com/jobs/view/4483342465": {
     "title": "Serveur H/F",
     "category": "Restauration (service)",
@@ -29997,6 +29907,96 @@
     "title": "Serveur/se",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505188313": {
+    "title": "La Fédération Régionale des Maisons des Jeunes et de la Culture Occitanie recrute !",
+    "category": "Médiation culturelle / bibliothèque",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=ffaf5acd9e37b54b": {
+    "title": "Chargé de communication H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505247645": {
+    "title": "ASSISTANT COMMUNICATION (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505253916": {
+    "title": "CDI - Technicien Intégration audiovisuelle et Visioconférence (H/F)",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4504021397": {
+    "title": "Vendeur/Vendeuse - CDI - PARIS MATHURINS - TP",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4504686904": {
+    "title": "Conseiller vente / beauté - Monop'Beauty F/H",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=752cbbf639173f9f": {
+    "title": "Réceptionniste Hôtel H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4505270099": {
+    "title": "Réceptionniste F/H/X",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=bd0beed82d157258": {
+    "title": "Hôte de caisse et d’Accueil (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=40003fa2f69960c8": {
+    "title": "Hôte(sse) d’accueil - [dans le secteur agro-alimentaire ]",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=8585b03967a421ab": {
+    "title": "HOTE/HOTESSE D'ACCUEIL POLYVALENTE (H/F) H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=bb36c95ca8f10b65": {
+    "title": "Employé/e polyvalent/e en salle",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=3593ecda3fdc6e77": {
+    "title": "Équipier polyvalent de restauration rapide H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=4dfaac6ed7e3383d": {
+    "title": "Commis de salle La Fantaisie H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4506381013": {
+    "title": "Serveur",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
     "first_seen": "2026-12-25"
   }
 }
