@@ -1,34 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4482657071": {
-    "title": "Référent de médiation sociale et culturelle de proximité (H/F)",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482642583": {
-    "title": "Agent d'accueil, billetterie & surveillance -Événements culturels (H/F)",
-    "category": "Événementiel",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://www.linkedin.com/jobs/view/4482636986": {
-    "title": "Chargé de communication digitale (H/F)",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=67cb293ac34f741f": {
-    "title": "Vendeur en boulangerie H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
-  "https://fr.indeed.com/viewjob?jk=9f32d4d681511ec6": {
-    "title": "Vendeur/Vendeuse snack H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-24"
-  },
   "https://fr.indeed.com/viewjob?jk=8431e97466fe091c": {
     "title": "Vendeur H/F",
     "category": "Vente",
@@ -29995,6 +29965,36 @@
   },
   "https://fr.indeed.com/viewjob?jk=5017ef91c14b7954": {
     "title": "SERVEUR / SERVEUSE – CDI",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4506346292": {
+    "title": "Réserviste : SPECIALISTE-PHOTOGHAPHE-CREATEUR DE CONTENUS - Sécurité, Défense, Résilience nationale",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4504686903": {
+    "title": "Conseiller vente / beauté - Monop'Beauty F/H",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://www.linkedin.com/jobs/view/4504603704": {
+    "title": "Conseiller/ère de vente (35h)",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=2f1476fed1d97789": {
+    "title": "Employé(e) d'Accueil — H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-25"
+  },
+  "https://fr.indeed.com/viewjob?jk=6ab369898e787f1c": {
+    "title": "Employé de restauration collective",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-25"
