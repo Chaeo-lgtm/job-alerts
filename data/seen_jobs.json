@@ -1,22 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=1683808c9c261092": {
-    "title": "Employé polyvalent en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-25"
-  },
-  "https://fr.indeed.com/viewjob?jk=871c001c54084995": {
-    "title": "Vendeur Service / Découpe bois & verre (F/H)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-25"
-  },
-  "https://fr.indeed.com/viewjob?jk=003abe951938399d": {
-    "title": "Vendeur poissonnerie H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-25"
-  },
   "https://fr.indeed.com/viewjob?jk=de0378beef918583": {
     "title": "Serveur / Serveuse en extra (H/F) — Le 17.45 Batignolles",
     "category": "Restauration (service)",
@@ -27913,7 +27895,7 @@
   },
   "https://fr.indeed.com/viewjob?jk=11e86077666390c9": {
     "title": "Serveur/vendeur polyvalent.e salon de thé H/F 15H",
-    "category": "Vente",
+    "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-20"
   },
@@ -29997,6 +29979,24 @@
     "title": "Serveur H/F contrat 20h CDD 1 mois renouvelable",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://www.linkedin.com/jobs/view/4505255431": {
+    "title": "Senior Content & Social Media Manager (B2B)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-26"
+  },
+  "https://www.linkedin.com/jobs/view/4497820290": {
+    "title": "GRAPHISTE - ASSISTANT DA (F/H/X)",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-26"
+  },
+  "https://www.linkedin.com/jobs/view/4504211171": {
+    "title": "Employée polyvalente / Employé polyvalent (fruits et légumes) H/F",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
     "first_seen": "2026-12-26"
   }
 }
