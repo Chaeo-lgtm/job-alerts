@@ -1,64 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=9646e0cc2905a21c": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-25"
-  },
-  "https://fr.indeed.com/viewjob?jk=695d8cb22211e752": {
-    "title": "Employé polyvalent en restauration rapide H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-25"
-  },
-  "https://fr.indeed.com/viewjob?jk=6036516b1cf2db1b": {
-    "title": "Chef de Projet Communication Confirme H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-25"
-  },
-  "https://fr.indeed.com/viewjob?jk=b62f8be955181396": {
-    "title": "serveur / serveuse",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=9774aa982fa465e8": {
-    "title": "Serveur petit déjeuner H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=22d1d496d7f3d475": {
-    "title": "Serveur en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/83653052.html": {
-    "title": "Employé de Restauration Collective H/FNewrest Services & Supports",
-    "category": "Restauration (service)",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84787394.html": {
-    "title": "Magasinier des Bibliothèques H/FService Public",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=1a47f08cf2a0b34f": {
-    "title": "Chargé(e) de Communication Corporate, Interne & Marque Employeur (CDD) – H/F",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4482944366": {
-    "title": "Délégué à la communication",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
   "https://www.linkedin.com/jobs/view/4481436333": {
     "title": "AV Technical Specialist - Video - Paris",
     "category": "Audiovisuel / photo / graphisme",
@@ -29997,6 +29937,66 @@
     "title": "Serveur de restaurant",
     "category": "Restauration (service)",
     "source": "Linkedin",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=4cda953b2351f001": {
+    "title": "Chargé de Communication Digitale et Marketing H/F",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=69b8d028f9786352": {
+    "title": "Account Manager Social Media Junior (F/H)",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=ea2a21999dbc43f3": {
+    "title": "Vendeur/se-caissier/ère polyvalent/e",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=6bd0e932f8479366": {
+    "title": "Vendeur H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://www.linkedin.com/jobs/view/4505299383": {
+    "title": "Réceptionniste polyvalent(e) – Temps plein (H/F)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=4e869a5b80a469ab": {
+    "title": "Réceptionniste polyvalent(e) – Temps plein (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=4e967a08ac25d611": {
+    "title": "Runner/Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=0f1787cc9f072e4e": {
+    "title": "Serveur/Barman H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=e4fe5b2efdc91ac8": {
+    "title": "Serveur/Barman H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=d87607d6ecf3cfec": {
+    "title": "Serveur H/F - Temps partiel",
+    "category": "Restauration (service)",
+    "source": "Indeed",
     "first_seen": "2026-12-26"
   }
 }
