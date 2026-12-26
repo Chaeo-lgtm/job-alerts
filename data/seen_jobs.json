@@ -1,22 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4481436333": {
-    "title": "AV Technical Specialist - Video - Paris",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=c4f037d30f700797": {
-    "title": "Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4482935805": {
-    "title": "VENDEUR(SE) - BOULOGNE",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
   "https://www.linkedin.com/jobs/view/4483541305": {
     "title": "Conseiller.e de vente - Saint Honoré F/H",
     "category": "Vente",
@@ -29995,6 +29977,24 @@
   },
   "https://fr.indeed.com/viewjob?jk=d87607d6ecf3cfec": {
     "title": "Serveur H/F - Temps partiel",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-26"
+  },
+  "https://www.linkedin.com/jobs/view/4489269367": {
+    "title": "Chargé.e de Communication Sensible",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-26"
+  },
+  "https://www.linkedin.com/jobs/view/4495172778": {
+    "title": "CDI - Conseiller de vente - Beauté & Institut (F/H) - Le Bon Marché",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=2f1fcbcc8c25da65": {
+    "title": "serveur/se temps partiel",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-26"
