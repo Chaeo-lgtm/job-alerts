@@ -1,22 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4483541305": {
-    "title": "Conseiller.e de vente - Saint Honoré F/H",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4483541268": {
-    "title": "Conseiller.e de vente - Montaigne F/H",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4481423940": {
-    "title": "Réceptionniste (H/F) - Splendide Royal Hôtel",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84790959.html": {
     "title": "Agent d'Accueil H/FIFAE Accueil",
     "category": "Accueil / réception",
@@ -29998,5 +29980,23 @@
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-26"
+  },
+  "https://fr.indeed.com/viewjob?jk=f6428a74985023a3": {
+    "title": "SOCIAL MEDIA MANAGER & CONTENT CREATOR",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.linkedin.com/jobs/view/4505424134": {
+    "title": "Employé libre-service polyvalent (f/h)",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=5526b738251ac512": {
+    "title": "Serveur & Barman H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
   }
 }
