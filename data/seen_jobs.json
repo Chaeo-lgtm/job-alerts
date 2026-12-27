@@ -1,22 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84790959.html": {
-    "title": "Agent d'Accueil H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84791022.html": {
-    "title": "Agent d'Accueil Administratif H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84790775.html": {
-    "title": "Agent d'Accueil en Établissement Public H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84787444.html": {
     "title": "Hotesse d'Accueil H/FActual group",
     "category": "Accueil / réception",
@@ -29995,6 +29977,24 @@
   },
   "https://fr.indeed.com/viewjob?jk=5526b738251ac512": {
     "title": "Serveur & Barman H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=35dba2ce7dedd4de": {
+    "title": "Community manager",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.linkedin.com/jobs/view/4504276175": {
+    "title": "Ingénieur vidéo IPTV / OTT",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=0d4837a77fbe500c": {
+    "title": "Serveur en restauration H/F temps partiel",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-27"
