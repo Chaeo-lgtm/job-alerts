@@ -1,22 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84790884.html": {
-    "title": "Réceptionniste H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84792451.html": {
-    "title": "Réceptionniste H/FLIP Tertiaire",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84790995.html": {
-    "title": "Réceptionniste Polyvalent H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84791007.html": {
     "title": "Réceptionniste - Secteur du Luxe H/FIFAE Accueil",
     "category": "Accueil / réception",
@@ -29995,6 +29977,24 @@
   },
   "https://fr.indeed.com/viewjob?jk=39dd41b46face4d6": {
     "title": "Recherche Serveuse / Serveur",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.linkedin.com/jobs/view/4506188670": {
+    "title": "Chargé d’animation et de communication réseau H/F/X",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-27"
+  },
+  "https://www.linkedin.com/jobs/view/4481960617": {
+    "title": "Graphiste H/F",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=4790812ca1fa71f9": {
+    "title": "Serveur polyvalent H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-27"
