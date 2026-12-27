@@ -1,22 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84787444.html": {
-    "title": "Hotesse d'Accueil H/FActual group",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=37b0f2e13dcf4d75": {
-    "title": "FR - Réceptionniste jour 38H30 / CDI",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4483537181": {
-    "title": "Hôtel Groupe Joulie  - Réceptionniste de nuit H/F - Planning 4J / 3J",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84790884.html": {
     "title": "Réceptionniste H/FIFAE Accueil",
     "category": "Accueil / réception",
@@ -29995,6 +29977,24 @@
   },
   "https://fr.indeed.com/viewjob?jk=0d4837a77fbe500c": {
     "title": "Serveur en restauration H/F temps partiel",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=1ce58773904b8475": {
+    "title": "Vendeur(se) en boutique (H/F) - Makers Editions",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=8032f4bf7e3f00ea": {
+    "title": "Agent d'accueil (H/F/N)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=39dd41b46face4d6": {
+    "title": "Recherche Serveuse / Serveur",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-27"
