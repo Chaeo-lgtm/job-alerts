@@ -1,22 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=30cf73c058e5352a": {
-    "title": "COMMUNICATION & COMMUNITY MANAGEMENT",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=22858bcf06d22e27": {
-    "title": "Chargé(e) de Marketing & Communication / Business Development",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4483547620": {
-    "title": "Monteur(se) Vidéo confirmé(e) Youtube (F/H/X) - CDI - Paris",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
   "https://fr.indeed.com/viewjob?jk=d213c016cfb4bbec": {
     "title": "Conseiller de vente H/F - CDD Week-end",
     "category": "Vente",
@@ -29995,6 +29977,24 @@
   },
   "https://fr.indeed.com/viewjob?jk=9635e0ed6d51400b": {
     "title": "Employé/e polyvalent/e de restauration rapide",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=173e4b86861d7f6a": {
+    "title": "Serveur.euse (temps partiel) - Maslow Group",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=65d889b54fdaa541": {
+    "title": "Serveur/Serveuse polyvalent(e) en pizzeria H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=72ca0e6617bf1807": {
+    "title": "Employé polyvalent en restauration H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-28"
