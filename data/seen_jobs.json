@@ -1,40 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84791007.html": {
-    "title": "Réceptionniste - Secteur du Luxe H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84791105.html": {
-    "title": "Réceptionniste - Maison de Luxe H/FIFAE Accueil",
-    "category": "Accueil / réception",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4483537177": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.linkedin.com/jobs/view/4482962025": {
-    "title": "Employé Polyvalent de Restauration (F/H) - Créteil (94)",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-26"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84804718.html": {
-    "title": "Chargé d'Etudes Médiation Lieux Culturels H/FMinistère des armées - Civils de la Défense",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "HelloWork",
-    "first_seen": "2026-10-26"
-  },
-  "https://fr.indeed.com/viewjob?jk=4af4b5b3c3ca5553": {
-    "title": "Social Media Manager Senior : un tremplin vers le poste de Head of Social Media !",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-26"
-  },
   "https://fr.indeed.com/viewjob?jk=30cf73c058e5352a": {
     "title": "COMMUNICATION & COMMUNITY MANAGEMENT",
     "category": "Communication / création de contenu",
@@ -29998,5 +29962,41 @@
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-27"
+  },
+  "https://fr.indeed.com/viewjob?jk=acf51958964dad6f": {
+    "title": "Technicien multimédia/chargé de communication F/H",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=1cf7e671c2baf2cc": {
+    "title": "Vendeur.se Beaugrenelle - 35 h/sem - CDI",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=729e00543262a54a": {
+    "title": "Vendeur polyvalent en magasin Bio H/F - 20h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
+  },
+  "https://www.linkedin.com/jobs/view/4505540211": {
+    "title": "Vendeur.se Beaugrenelle - 35 h/sem - CDI",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-28"
+  },
+  "https://www.linkedin.com/jobs/view/4506672241": {
+    "title": "Vendeur Conseil Jardin H/F",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-28"
+  },
+  "https://fr.indeed.com/viewjob?jk=9635e0ed6d51400b": {
+    "title": "Employé/e polyvalent/e de restauration rapide",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-28"
   }
 }
