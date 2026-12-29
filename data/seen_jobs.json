@@ -1,136 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4483686354": {
-    "title": "CDI - VENDEUR.SE - BERSHKA - PARIS RIVOLI (H/F)",
-    "category": "Vente",
-    "source": "Linkedin",
-    "first_seen": "2026-10-27"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84866414.html": {
-    "title": "Conseiller de Vente H/FAroma Zone | Hyteck",
-    "category": "Vente",
-    "source": "HelloWork",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=0937be40fa60a5fc": {
-    "title": "Assistant(e) Administratif(ve) & Commercial(e) / Chargé(e) d'Accueil",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=4831171e50f5b04a": {
-    "title": "Hôte d'accueil (H/F)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=6253a82bae2d918e": {
-    "title": "Secrétaire d’accueil médico-sociale et d’appui au service administratif-RH (H/F)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=f5efc354a5408007": {
-    "title": "Réceptionniste H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://www.linkedin.com/jobs/view/4484218180": {
-    "title": "Hôte d'accueil H/F",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-27"
-  },
-  "https://www.linkedin.com/jobs/view/4484205641": {
-    "title": "FR - Réceptionniste (H/F/X)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=3a4f676891c9ba8b": {
-    "title": "Hôte(sse) d'Accueil en entreprise - CDI Temps Plein",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=c87f91fbab2fb169": {
-    "title": "Réceptionniste de jour (F/H/X) - Temps plein – 38,5H",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=dde772e0c232b491": {
-    "title": "Réceptionniste H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=4058b1365b9b9b3b": {
-    "title": "Réceptionniste (H/F)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://www.linkedin.com/jobs/view/4482213623": {
-    "title": "Réceptionniste (H/F) - Splendide Royal Hôtel",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=87cdd3ae0ab8d25d": {
-    "title": "Equipier polyvalent de restauration H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=f70fa26a7adf4818": {
-    "title": "Équipier Polyvalent de Nuit H/F – Quick Villeneuve-Saint-Georges",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84850320.html": {
-    "title": "Employé Polyvalent Ventes Privées Mode Intérim 02 au 06 Novembre 2026 H/FSintel",
-    "category": "Équipier polyvalent",
-    "source": "HelloWork",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=65f129c41bbb2cee": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=9a49065c9310519c": {
-    "title": "Serveur/Serveuse en salle et au bar H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=6bc28261c99b3c5e": {
-    "title": "Offre d’emploi étudiant – Serveur / Serveuse",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=4d2cc1941eaa7665": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=77c3e368ddc4fe19": {
-    "title": "Serveur en - Asnières-sur-Seine (92) H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=fff2b654e04f9699": {
-    "title": "Serveuse / Serveur – Restaurant japonais – 35 h",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
   "https://www.linkedin.com/jobs/view/4484007933": {
     "title": "Serveur Petit-Déjeuner",
     "category": "Restauration (service)",
@@ -29995,6 +29863,138 @@
   },
   "https://www.linkedin.com/jobs/view/4506203654": {
     "title": "AGENT DE RESTAURATION (F/H) - COLLÈGE JOSEPH BARA (PALAISEAU)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=67891efa30881f52": {
+    "title": "Chargé.e marketing et communication (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=cd63fa694131b7d8": {
+    "title": "Social Media & Influence Manager",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4507009935": {
+    "title": "Chef·fe de projet Plateformes & Communication",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=986e3123daa92732": {
+    "title": "Setter Instagram / Community Manager confirmé (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4506258262": {
+    "title": "Events & Social Media Specialist",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4496350959": {
+    "title": "Chargé(e) de Marketing Digital (H/F)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=2f90adbf75aa236d": {
+    "title": "Vendeur polyvalent en magasin Bio H/F CDD",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=39323f2908acc944": {
+    "title": "Hôte d'accueil-Temps complet après midi (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=ba6a993d7e4bec46": {
+    "title": "Agent d'accueil (H/F/N)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4506256646": {
+    "title": "Réceptionniste H/F EXTRA",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4506262206": {
+    "title": "Réceptionniste de nuit H/F",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=fdd5ed58c6d1d830": {
+    "title": "Agent d accueil et d entretien du complexe sportif des Tourneroches (H/F) - EC9878",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=334af37a3a71989b": {
+    "title": "CHEF DE RECEPTION",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=9195bce541624a07": {
+    "title": "Équipier polyvalent en restauration – Temps partiel",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=415e2e842454a807": {
+    "title": "Agent/Equipier polyvalent station de lavage voiture H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4506869142": {
+    "title": "Employé libre-service polyvalent (f/h)",
+    "category": "Équipier polyvalent",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=fb473f720eea49e1": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=98db2dd96513c500": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4507087612": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=7b620789263987c1": {
+    "title": "RE26001 - Employé polyvalent de restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://fr.indeed.com/viewjob?jk=470ea94b3481dd5a": {
+    "title": "RE26001 - Employé polyvalent de restauration H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4506258281": {
+    "title": "Employé Polyvalent de Restauration (F/H) - Saint-Germain-en-Laye (78)",
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-29"
