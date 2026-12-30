@@ -1,52 +1,4 @@
 {
-  "https://www.linkedin.com/jobs/view/4484007933": {
-    "title": "Serveur Petit-Déjeuner",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=074f81c8795ea50c": {
-    "title": "Stage Médiateur culturel PARIS 3ème F/H",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=492824fbeecb82dd": {
-    "title": "Stage - stagiaire capitalisation et création d'une bibliothèque \"coût / carbone\" des prestations. (pfe) - h/f",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=41acb826c18067d9": {
-    "title": "Chargé·e de Communication & Marketing B2B",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=db62246c2e116151": {
-    "title": "Assistant marketing et communication",
-    "category": "Communication / création de contenu",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://www.linkedin.com/jobs/view/4484229650": {
-    "title": "Éditeur vidéo",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "Linkedin",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=38ed07c66f837842": {
-    "title": "Vendeur F/H - CDI - Temps Plein",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
-  "https://fr.indeed.com/viewjob?jk=3025077467013e96": {
-    "title": "Conseiller-ère Vente Omnicanal (H/F) - CDD du 9/11 au 31/12",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-27"
-  },
   "https://fr.indeed.com/viewjob?jk=99d5485bc1318dbf": {
     "title": "Conseiller de vente H/F - CDD 25H Période de noël - ITALIE 2",
     "category": "Vente",
@@ -29998,5 +29950,53 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2026-12-29"
+  },
+  "https://www.linkedin.com/jobs/view/4504791745": {
+    "title": "Chargé(e) de marketing digital et contenus (CDI)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.linkedin.com/jobs/view/4507092498": {
+    "title": "Bénévolat : Je réalise des captations photo et vidéo lors de concerts d'artistes émergents",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=b86ea1f28895326d": {
+    "title": "Vendeur 30h à La Défense f/h",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-30"
+  },
+  "https://www.linkedin.com/jobs/view/4506250821": {
+    "title": "CDI - Vendeur(se) - Stand Boulangerie - La Grande Epicerie de Paris",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=05d070938888360b": {
+    "title": "Conseiller de vente H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=5d79e48f1d5f4186": {
+    "title": "Réceptionniste en CDI ( H/F ) - Courtyard by Marriott Paris Gare de Lyon",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=0d5578d25f8adedd": {
+    "title": "Réceptionniste de nuit H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-30"
+  },
+  "https://fr.indeed.com/viewjob?jk=085210c955376d83": {
+    "title": "La Québécoise recrute son/sa futur(e) serveur/serveuse !",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-30"
   }
 }
