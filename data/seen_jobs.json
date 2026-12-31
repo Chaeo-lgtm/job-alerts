@@ -1,58 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=7369ac3050dc3b3c": {
-    "title": "Hôte d'accueil (H/F)",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=ec2c7f45b85ce827": {
-    "title": "Chargé(e) d'accueil - Loge Courrier (H/F) - Temps complet - CDI - Paris 7",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=2cfa66e49fbd64de": {
-    "title": "RECEPTIONNISTE H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://www.linkedin.com/jobs/view/4484448723": {
-    "title": "IBIS STYLES Versailles Saint Quentin en Yvelines - Réceptionniste (H/F)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-28"
-  },
-  "https://www.linkedin.com/jobs/view/4484101148": {
-    "title": "Premier de réception Multisites (F/H/X)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-28"
-  },
-  "https://www.linkedin.com/jobs/view/4484283178": {
-    "title": "Réceptionniste Welcomer tournant (H/F/X)",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=2f88305b017c0a91": {
-    "title": "Réceptionniste Hôtel H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=b70e068f5101cef3": {
-    "title": "Equipier polyvalent",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://www.linkedin.com/jobs/view/4484731337": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Linkedin",
-    "first_seen": "2026-10-28"
-  },
   "https://fr.indeed.com/viewjob?jk=3b3763e85e5807ba": {
     "title": "Chargé de communication - CDI - F/H",
     "category": "Communication / création de contenu",
@@ -29996,6 +29942,60 @@
   "https://fr.indeed.com/viewjob?jk=668d55ecc1d73e68": {
     "title": "EMPLOYE POLYVALENT RESTAURATION H/F",
     "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=3b2a67244e8b70e8": {
+    "title": "Assistant·e commercial·e / Community manager",
+    "category": "Communication / création de contenu",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=e6b5e36768fbb2ae": {
+    "title": "Assistant décorateur / Assistante décoratrice événementiel – montage (H/F)",
+    "category": "Événementiel",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=20b9e73b1c8fd709": {
+    "title": "CDD - Vendeur en animalerie H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=fdc285db3a76b014": {
+    "title": "Conseiller de Vente (H/F)",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=0ebe87c696791757": {
+    "title": "Vendeur / Vendeuse F/H",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4507800910": {
+    "title": "Vendeur Conseil F/H",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=18db7aeabaadaa3a": {
+    "title": "Réceptionniste (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4505736519": {
+    "title": "Réceptionniste H/F",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=c94dd31c8291a8e7": {
+    "title": "Equipier(e) polyvalent(e) - H/F",
+    "category": "Équipier polyvalent",
     "source": "Indeed",
     "first_seen": "2026-12-31"
   }
