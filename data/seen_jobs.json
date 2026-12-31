@@ -1,76 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=daca0f750e6a76db": {
-    "title": "Equipière polyvalente en restauration rapide H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=1322dab96f2e96af": {
-    "title": "Vendeur polyvalent H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=bb2d32de63c088b9": {
-    "title": "Equipier polyvalent restauration rapide H/F",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=b6c32a6fc0570151": {
-    "title": "Equipier polyvalent",
-    "category": "Équipier polyvalent",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=b346f2f39e7c205a": {
-    "title": "Serveur en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=91b779a633c9212e": {
-    "title": "Serveur et Barman H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=6d9dee79a1c9b80d": {
-    "title": "Serveur / Serveuse en EHPAD (H/F) H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=581b65d85ee32f14": {
-    "title": "Serveur/Barman H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=3073659d09641b6a": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://fr.indeed.com/viewjob?jk=cd6bbcd1aa5323de": {
-    "title": "Employé polyvalent en restauration rapide H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-28"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84888444.html": {
-    "title": "Employé de Restauration H/FCOMPASS GROUP",
-    "category": "Restauration (service)",
-    "source": "HelloWork",
-    "first_seen": "2026-10-28"
-  },
-  "https://www.linkedin.com/jobs/view/4484475970": {
-    "title": "Référent du centre socio-culturel (h/f)",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-28"
-  },
   "https://www.linkedin.com/jobs/view/4482508877": {
     "title": "Coordinateur Opérationnel VMI Dépôt-Vente Culturel (\"Middle Officer Business Analyst\")",
     "category": "Médiation culturelle / bibliothèque",
@@ -22500,7 +22428,7 @@
     "first_seen": "2026-12-11"
   },
   "https://www.linkedin.com/jobs/view/4491757181": {
-    "title": "Consultant | Strategic Communications",
+    "title": "Consultant | Public affairs, Reputation Management & Communication",
     "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-11"
@@ -29995,6 +29923,78 @@
   },
   "https://fr.indeed.com/viewjob?jk=c3bf2fa2ccb0fe3b": {
     "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4507046192": {
+    "title": "Chargé de communication Asie - Océanie (F/H)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4506160848": {
+    "title": "Chargé de communication Euclid H/F",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4507516354": {
+    "title": "GRAPHISTE FREELANCE CONFIRMÉ·E — 2 À 5 ANS D’EXPÉRIENCE",
+    "category": "Audiovisuel / photo / graphisme",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=97c8db078ee6245b": {
+    "title": "Conseiller.e de ventes - Soufflot - CDD 35h - H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=310ae1f8f012673f": {
+    "title": "Hospitality Officer / Hôte d'Accueil",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4506701098": {
+    "title": "Réceptionniste en hôtellerie  (F/H)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4506598203": {
+    "title": "Hôte(sse) d’accueil - Fond d'investissement",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://www.linkedin.com/jobs/view/4506703132": {
+    "title": "Chef Hôtesse d'Accueil H/F - Hôtel Experimental Marais",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=e3509688fbb539c9": {
+    "title": "Chef de réception H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=6222121ef33b1831": {
+    "title": "Équipier polyvalent / Équipière polyvalente (H/F)",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=9d060d1ff293c000": {
+    "title": "Employé commercial polyvalent H/F",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2026-12-31"
+  },
+  "https://fr.indeed.com/viewjob?jk=7265e6b2389f2b5a": {
+    "title": "Serveur/Serveuse/Runneuse H/F",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2026-12-31"
