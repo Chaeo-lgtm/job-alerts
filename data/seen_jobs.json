@@ -1,82 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=2d150832c0a7a426": {
-    "title": "Conseiller de Vente (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=6cb5036fd25f32e7": {
-    "title": "Vendeur/ vendeuse en magasin",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=2b5f0e5a91da1342": {
-    "title": "Vendeur polyvalent H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=e2beb8ff3d114e20": {
-    "title": "CONSEILLER DE VENTE H/F - CDD DE NOËL",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=cfb72fe89bb39909": {
-    "title": "Conseiller de Vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=59a1c593a01b98ca": {
-    "title": "Conseiller de Vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=0546c0011114fd85": {
-    "title": "Hôte de vente Notre-Dame de Paris (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=b847d45f055a4848": {
-    "title": "Rayonniste en pharmacie H/F + vendeuse de parapharmacie",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://www.linkedin.com/jobs/view/4484286141": {
-    "title": "Réceptionniste tournant H/F",
-    "category": "Accueil / réception",
-    "source": "Linkedin",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=bd222362f05dfd5b": {
-    "title": "Receptionist",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=0ab2bfcd3d609930": {
-    "title": "Receptionniste",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=3f0cc08543dc6c86": {
-    "title": "Réceptionniste - Ambassadeur H/F",
-    "category": "Accueil / réception",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=8b66624518829181": {
-    "title": "Employé(e) Polyvalent(e) de Restauration",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
   "https://fr.indeed.com/viewjob?jk=27bef38c919d24ac": {
     "title": "Serveur H/F",
     "category": "Restauration (service)",
@@ -28843,7 +28765,7 @@
   },
   "https://www.linkedin.com/jobs/view/4505300380": {
     "title": "Graphiste Senior Digital",
-    "category": "Audiovisuel / photo / graphisme",
+    "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-29"
   },
@@ -29997,6 +29919,84 @@
     "title": "Employé/e polyvalent/e de restauration",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4507593579": {
+    "title": "Marketing Manager - Content & Digital - Marketing (f/m/d)",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4499261980": {
+    "title": "Concepteur(trice) Digital Learning / Learning Experience Designer CDD F/H",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4498319824": {
+    "title": "CDI Vendeur / découpe bois verre (H/F)  - Montigny les Cormeilles",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4491827671": {
+    "title": "Vendeur.se Véhicules Neufs (H/F)",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=82bf682e9b3ad445": {
+    "title": "Vendeurs (f/h) - CDI 25h/16h - Vélizy",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=490898f74f1debb2": {
+    "title": "Conseiller de vente - H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4507910518": {
+    "title": "Réceptionniste (H/F) - Splendide Royal Hôtel",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=3fcb1b001442717a": {
+    "title": "Réceptionniste / Concierge (F/H) - Esprit Saint Germain",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4507946568": {
+    "title": "Réceptionniste F/H",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=2972d5b51dff0cc4": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=b912d6e68a8936ad": {
+    "title": "Commis de salle H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4507931113": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4505807458": {
+    "title": "Commis de salle - Bar (H/F)",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
     "first_seen": "2027-01-01"
   }
 }
