@@ -1,34 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=6862c46ea09bb61c": {
-    "title": "Concepteur-Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=1f2ff7247e6be051": {
-    "title": "Hôte service client magasin (H/F) - Bonneuil - CDI 35h",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=7441ea1d5e70ae3b": {
-    "title": "Assistant(e) Administration des Ventes (ADV) (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=2455780a1f81fa09": {
-    "title": "Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=9e14613e862fc5c2": {
-    "title": "Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
   "https://fr.indeed.com/viewjob?jk=2d150832c0a7a426": {
     "title": "Conseiller de Vente (H/F)",
     "category": "Vente",
@@ -22668,7 +22638,7 @@
     "first_seen": "2026-12-12"
   },
   "https://www.linkedin.com/jobs/view/4499149583": {
-    "title": "Chef De Projets Communication F/H",
+    "title": "Chef De Projet Communication F/H",
     "category": "Communication / création de contenu",
     "source": "Linkedin",
     "first_seen": "2026-12-12"
@@ -29995,6 +29965,36 @@
   },
   "https://fr.indeed.com/viewjob?jk=28b78a7b81af928c": {
     "title": "Employé polyvalent en restauration rapide – Chicken Go Paris 19",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4506787846": {
+    "title": "Vendeur(se) - Paris 1er",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=31aa7bac31588d83": {
+    "title": "lyf Guard / Réceptionniste (F/H/NB) - lyf Gambetta Paris",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4506015077": {
+    "title": "Réceptionniste (H/F) - Splendide Royal Hôtel",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=2da9160a24df0574": {
+    "title": "Serveur polyvalent H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=523e7a3a4faa486c": {
+    "title": "Employé/e polyvalent/e de restauration",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2027-01-01"
