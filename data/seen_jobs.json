@@ -1,64 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=07ef7ab14abce552": {
-    "title": "Commis de salle H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=06ae7527fd6fb64a": {
-    "title": "Employé polyvalent en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://www.linkedin.com/jobs/view/4482582045": {
-    "title": "Head of Marketing & Community",
-    "category": "Communication / création de contenu",
-    "source": "Linkedin",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=f42554f0450ba223": {
-    "title": "Assistant(e) Administration des Ventes (ADV) (H/F)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=7c9ddfab824ddf3b": {
-    "title": "Vendeur F/H - CDI - Temps Partiel",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=97a0bdb74738d092": {
-    "title": "Vendeur (H/F) en magasin - cour des matériaux - Lognes",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=1b260fca9e8ed684": {
-    "title": "CONSEILLER DE VENTE H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=f9c92afbde2317ae": {
-    "title": "Conseiller(e) de Vente Calzedonia - CDD 24h - Paris - Rue du Commerce",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=b807845acb7c065c": {
-    "title": "Vendeur F/H - CDD 4 mois - Temps plein",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=bf54a29f7f578d1a": {
-    "title": "Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
   "https://fr.indeed.com/viewjob?jk=6862c46ea09bb61c": {
     "title": "Concepteur-Vendeur H/F",
     "category": "Vente",
@@ -29995,6 +29935,66 @@
   },
   "https://fr.indeed.com/viewjob?jk=4f3c0ee83e06c0cd": {
     "title": "SERVEUR / SERVEUSE H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4498331561": {
+    "title": "Content & Social Media Manager",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4505848252": {
+    "title": "Bénévolat : Chargé(e) de communication pour une association engagée auprès des femmes",
+    "category": "Communication / création de contenu",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=fdc977613dd056fb": {
+    "title": "Vendeur (H/F)",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4489259583": {
+    "title": "Vendeur Conseil Beauté F/H",
+    "category": "Vente",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=0e21d7400d4a4523": {
+    "title": "Hôte(sse) d'accueil - H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=d12d14b03f7754e5": {
+    "title": "Receptioniste de nuit H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://www.linkedin.com/jobs/view/4505730009": {
+    "title": "Receptionist and General Services Coordinator (M/F)",
+    "category": "Accueil / réception",
+    "source": "Linkedin",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=3b299fefb97438f1": {
+    "title": "Employé polyvalent en restauration rapide H/F - CDD",
+    "category": "Équipier polyvalent",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=48ed43abaeedff2b": {
+    "title": "Serveur Petit Déjeuner (F/H) CDI Temps partiel 27h",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=28b78a7b81af928c": {
+    "title": "Employé polyvalent en restauration rapide – Chicken Go Paris 19",
     "category": "Restauration (service)",
     "source": "Indeed",
     "first_seen": "2027-01-01"
