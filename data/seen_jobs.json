@@ -1,52 +1,4 @@
 {
-  "https://www.hellowork.com/fr-fr/emplois/84937573.html": {
-    "title": "Charge de Communication H/FAG2R LA MONDIALE",
-    "category": "Communication / création de contenu",
-    "source": "HelloWork",
-    "first_seen": "2026-10-29"
-  },
-  "https://www.hellowork.com/fr-fr/emplois/84929210.html": {
-    "title": "Marketing Artist - Ads Vidéo H/FTeam.is",
-    "category": "Audiovisuel / photo / graphisme",
-    "source": "HelloWork",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=0ab4d72f1840be6b": {
-    "title": "Monteur-Vendeur H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=1c4dcbc6b9446a69": {
-    "title": "Fruits et Légumes VENDEUR H/F CDI Villepinte (93)",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=fbfe0315a8b284bd": {
-    "title": "Vendeur spécialisé automobile H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=15e112b236e31eba": {
-    "title": "Conseiller(ère) de vente en joaillerie - CDD décembre",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=01a5ea1af222cec3": {
-    "title": "Conseiller de vente - 21h - Paris H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=68496d094e03ecb9": {
-    "title": "Conseiller de vente H/F",
-    "category": "Vente",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
   "https://fr.indeed.com/viewjob?jk=404eb25f085f4ffa": {
     "title": "Vendeur H/F",
     "category": "Vente",
@@ -29995,6 +29947,54 @@
   },
   "https://www.linkedin.com/jobs/view/4507915832": {
     "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=88e4405c343565b7": {
+    "title": "RECEPTIONNISTE H/F",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=0101ec76df3c1120": {
+    "title": "Réceptionniste extra – week-end (H/F)",
+    "category": "Accueil / réception",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=c392d70fe31b9846": {
+    "title": "Serveur en salle H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=df0e249027f8d29d": {
+    "title": "Runner/Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=ffce4ac5d670e442": {
+    "title": "Employé/e polyvalent/e de restauration",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=be41b8f2bed1cbb0": {
+    "title": "Employé polyvalent en restauration rapide H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=4611bc1c96ff43f3": {
+    "title": "Serveur/se en restauration rapide",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://www.linkedin.com/jobs/view/4506253573": {
+    "title": "Employé Polyvalent de Restauration (F/H) - Châtenay-Malabry (92)",
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2027-01-02"
