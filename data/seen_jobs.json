@@ -1,34 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=188c91e54e754e76": {
-    "title": "Serveur H/F en poste coupure",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=c1f93b340efda4b4": {
-    "title": "Serveur en restauration H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=362e778cb2021b39": {
-    "title": "Serveur de Bar (H/F)",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://www.linkedin.com/jobs/view/4484224454": {
-    "title": "Stage Médiateur culturel PARIS 3ème F/H",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Linkedin",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=413a862bd48952d0": {
-    "title": "Recherche stagiaire droit social - disponibilité immédiate (durée du stage 3 à 6 mois)",
-    "category": "Médiation culturelle / bibliothèque",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
   "https://www.hellowork.com/fr-fr/emplois/84937573.html": {
     "title": "Charge de Communication H/FAG2R LA MONDIALE",
     "category": "Communication / création de contenu",
@@ -29997,6 +29967,36 @@
     "title": "Serveur / Serveuse polyvalent(e) – Street Food Italienne (H/F)",
     "category": "Restauration (service)",
     "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=7c2ff4e2c1860076": {
+    "title": "MONOPRIX – Vendeur Conseil Beauté H/F – CDI 35h avec formation avant embauche",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=3a19267763d07544": {
+    "title": "Vendeur conseil H/F - CDD",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=66c89cbb612340aa": {
+    "title": "Vendeur conseil H/F",
+    "category": "Vente",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=d92044580e0bd57a": {
+    "title": "Serveur / Serveuse – Poste Étudiant (5h/semaine - dimanche)",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://www.linkedin.com/jobs/view/4507915832": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Linkedin",
     "first_seen": "2027-01-02"
   }
 }
