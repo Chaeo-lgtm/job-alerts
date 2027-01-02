@@ -1,22 +1,4 @@
 {
-  "https://fr.indeed.com/viewjob?jk=27bef38c919d24ac": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=d9e8f7f03fe56429": {
-    "title": "Serveur H/F",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
-  "https://fr.indeed.com/viewjob?jk=9b0a6dd4ab6f00ad": {
-    "title": "Serveur polyvalent, commis pizzaïolo, pizzaïolo H/F - CDI soir",
-    "category": "Restauration (service)",
-    "source": "Indeed",
-    "first_seen": "2026-10-29"
-  },
   "https://fr.indeed.com/viewjob?jk=188c91e54e754e76": {
     "title": "Serveur H/F en poste coupure",
     "category": "Restauration (service)",
@@ -28765,7 +28747,7 @@
   },
   "https://www.linkedin.com/jobs/view/4505300380": {
     "title": "Graphiste Senior Digital",
-    "category": "Communication / création de contenu",
+    "category": "Audiovisuel / photo / graphisme",
     "source": "Linkedin",
     "first_seen": "2026-12-29"
   },
@@ -29998,5 +29980,23 @@
     "category": "Restauration (service)",
     "source": "Linkedin",
     "first_seen": "2027-01-01"
+  },
+  "https://fr.indeed.com/viewjob?jk=023721bed4ab4920": {
+    "title": "Serveur H/F",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=c4ee59e69d3a83f6": {
+    "title": "Serveur H/F Paris",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
+  },
+  "https://fr.indeed.com/viewjob?jk=a927a3a0df5fcf70": {
+    "title": "Serveur / Serveuse polyvalent(e) – Street Food Italienne (H/F)",
+    "category": "Restauration (service)",
+    "source": "Indeed",
+    "first_seen": "2027-01-02"
   }
 }
